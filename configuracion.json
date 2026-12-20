@@ -1,0 +1,45 @@
+{
+  "_ayuda": "Este archivo controla el modelo de córners. Puedes editarlo en GitHub (icono de lápiz). Lee la sección 'Configuración' del README antes de cambiar algo.",
+
+  "temporadas_historicas": 6,
+
+  "ligas": {
+    "E0": "Inglaterra - Premier League",
+    "E1": "Inglaterra - Championship",
+    "E2": "Inglaterra - League One",
+    "SC0": "Escocia - Premiership",
+    "SP1": "España - LaLiga",
+    "SP2": "España - Segunda",
+    "I1": "Italia - Serie A",
+    "I2": "Italia - Serie B",
+    "D1": "Alemania - Bundesliga",
+    "D2": "Alemania - 2. Bundesliga",
+    "F1": "Francia - Ligue 1",
+    "F2": "Francia - Ligue 2",
+    "N1": "Países Bajos - Eredivisie",
+    "B1": "Bélgica - Pro League",
+    "P1": "Portugal - Primeira Liga",
+    "T1": "Turquía - Süper Lig",
+    "G1": "Grecia - Super League"
+  },
+
+  "lineas": {
+    "total": [7.5, 8.5, 9.5, 10.5, 11.5, 12.5],
+    "local": [3.5, 4.5, 5.5, 6.5],
+    "visitante": [2.5, 3.5, 4.5, 5.5],
+    "handicap_local": [-2.5, -1.5, -0.5, 0.5, 1.5, 2.5]
+  },
+
+  "probabilidad_minima": 0.70,
+  "probabilidad_maxima": 0.85,
+  "opciones_por_partido": 3,
+
+  "historial_equipo": {
+    "peso_partido_reciente": 0.08,
+    "regresion_entre_temporadas": 0.6,
+    "partidos_minimos": 4
+  },
+
+  "url_base": "https://www.football-data.co.uk",
+  "url_fixtures": "https://www.football-data.co.uk/fixtures.csv"
+}
