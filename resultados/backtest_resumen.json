@@ -1,0 +1,11 @@
+{
+  "opciones": 42624,
+  "prob_media": 0.804,
+  "acierto_real": 0.806,
+  "partidos": 14208,
+  "temporadas_evaluadas": [
+    "2425",
+    "2526",
+    "2627"
+  ]
+}

@@ -1,0 +1,10 @@
+,local,visitante
+constante,0.726,0.709
+promedio_liga,0.455,0.455
+corners_a_favor,0.258,0.237
+corners_concedidos_rival,0.136,0.171
+tiros_a_favor,-0.022,-0.025
+tiros_concedidos_rival,0.113,0.205
+fuerza_mercado,0.155,0.147
+fuerza_mercado^2,-0.016,-0.015
+prob_goles,0.275,0.311
