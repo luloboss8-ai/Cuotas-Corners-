@@ -1,8 +1,8 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2026-12-20 16:41 UTC_
+_Actualizado: 2026-12-20 16:50 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
-_Todavía no hay opciones publicadas._
+Publicadas: **60** · Calificadas: **0** · Pendientes: **60**
 
 ## 2. Backtest (temporadas pasadas, sin mirar el futuro)
 Temporadas evaluadas: 2425, 2526, 2627 · Partidos: 14208
