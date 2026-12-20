@@ -1,0 +1,47 @@
+name: Backtest
+
+# Evalúa el modelo con las últimas temporadas. Se ejecuta cada lunes
+# y también a mano: pestaña Actions -> "Backtest" -> "Run workflow".
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-repo
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar backtest
+        run: python -m src.main backtest
+
+      - name: Guardar resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados RESULTADOS.md picks modelo
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Backtest $(date -u +'%Y-%m-%d')"
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi

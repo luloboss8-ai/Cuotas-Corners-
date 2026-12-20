@@ -1,0 +1,49 @@
+name: Corners diario
+
+# Se ejecuta solo, dos veces al día (horas en UTC: 10:00 = 5 a. m. en Colombia; 17:00 = 12 m.).
+# También puedes lanzarlo a mano: pestaña Actions -> "Corners diario" -> "Run workflow".
+on:
+  schedule:
+    - cron: "0 10 * * *"
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-repo
+  cancel-in-progress: false
+
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # siempre la versión más reciente, no la del momento en que se pidió
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Publicar opciones y calificar resultados
+        run: python -m src.main diario
+
+      - name: Guardar en el repositorio (esto es la prueba con fecha y hora)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add picks RESULTADOS.md modelo
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Opciones de córners $(date -u +'%Y-%m-%d %H:%M UTC')"
+            # Si otra ejecución guardó algo mientras tanto, integrar y quedarse con lo nuevo.
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi
