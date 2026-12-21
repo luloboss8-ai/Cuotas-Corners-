@@ -1,44 +1,4 @@
 liga,fecha,hora,local,visitante,mercado,prob,cuota_justa
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 7.5 córners en total,0.752,1.33
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 7.5 córners en total,0.248,4.03
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 8.5 córners en total,0.64,1.56
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 8.5 córners en total,0.36,2.78
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 9.5 córners en total,0.521,1.92
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 9.5 córners en total,0.479,2.09
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 10.5 córners en total,0.404,2.48
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 10.5 córners en total,0.596,1.68
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 11.5 córners en total,0.298,3.36
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 11.5 córners en total,0.702,1.42
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Más de 12.5 córners en total,0.209,4.78
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Menos de 12.5 córners en total,0.791,1.26
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local más de 3.5 córners,0.829,1.21
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local menos de 3.5 córners,0.171,5.85
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local más de 4.5 córners,0.707,1.41
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local menos de 4.5 córners,0.293,3.41
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local más de 5.5 córners,0.571,1.75
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local menos de 5.5 córners,0.429,2.33
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local más de 6.5 córners,0.435,2.3
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Local menos de 6.5 córners,0.565,1.77
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante más de 2.5 córners,0.646,1.55
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante menos de 2.5 córners,0.354,2.82
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante más de 3.5 córners,0.46,2.17
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante menos de 3.5 córners,0.54,1.85
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante más de 4.5 córners,0.297,3.37
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante menos de 4.5 córners,0.703,1.42
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante más de 5.5 córners,0.174,5.75
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Visitante menos de 5.5 córners,0.826,1.21
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local -2.5,0.521,1.92
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante +2.5,0.479,2.09
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local -1.5,0.619,1.62
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante +1.5,0.381,2.62
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local -0.5,0.712,1.4
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante +0.5,0.288,3.47
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local +0.5,0.794,1.26
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante -0.5,0.206,4.85
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local +1.5,0.862,1.16
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante -1.5,0.138,7.25
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners local +2.5,0.914,1.09
-T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,Hándicap córners visitante -2.5,0.086,11.63
 P1,2026-12-21,18:45,Rio Ave,Benfica,Más de 7.5 córners en total,0.804,1.24
 P1,2026-12-21,18:45,Rio Ave,Benfica,Menos de 7.5 córners en total,0.196,5.1
 P1,2026-12-21,18:45,Rio Ave,Benfica,Más de 8.5 córners en total,0.704,1.42
