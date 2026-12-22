@@ -1,61 +1,73 @@
 publicado_utc,liga,fecha,hora,local,visitante,corners_esperados_local,corners_esperados_visitante,corners_esperados_total,mercado,familia,linea,prob,cuota_minima,corners_local,corners_visitante,acierto
-2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Visitante más de 2.5 córners,visitante_mas,2.5,0.798,1.25,,,
-2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Hándicap córners local +2.5,handicap_local,2.5,0.793,1.26,,,
-2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Más de 7.5 córners en total,total_mas,7.5,0.777,1.29,,,
-2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Menos de 12.5 córners en total,total_menos,12.5,0.839,1.19,,,
-2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Visitante más de 2.5 córners,visitante_mas,2.5,0.832,1.2,,,
-2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Local menos de 6.5 córners,local_menos,6.5,0.829,1.21,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Hándicap córners local +2.5,handicap_local,2.5,0.848,1.18,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Menos de 12.5 córners en total,total_menos,12.5,0.804,1.24,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Local más de 3.5 córners,local_mas,3.5,0.763,1.31,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Menos de 12.5 córners en total,total_menos,12.5,0.829,1.21,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Hándicap córners local +2.5,handicap_local,2.5,0.8,1.25,,,
-2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Visitante más de 2.5 córners,visitante_mas,2.5,0.758,1.32,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Local más de 3.5 córners,local_mas,3.5,0.822,1.22,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Visitante menos de 5.5 córners,visitante_menos,5.5,0.819,1.22,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Menos de 12.5 córners en total,total_menos,12.5,0.794,1.26,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Hándicap córners local +1.5,handicap_local,1.5,0.8,1.25,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Menos de 12.5 córners en total,total_menos,12.5,0.795,1.26,,,
-2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Local más de 3.5 córners,local_mas,3.5,0.785,1.27,,,
-2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Menos de 12.5 córners en total,total_menos,12.5,0.826,1.21,,,
-2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Hándicap córners local +2.5,handicap_local,2.5,0.783,1.28,,,
-2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Visitante más de 2.5 córners,visitante_mas,2.5,0.773,1.29,,,
-2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Visitante más de 2.5 córners,visitante_mas,2.5,0.849,1.18,,,
-2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Menos de 12.5 córners en total,total_menos,12.5,0.777,1.29,,,
-2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Local menos de 6.5 córners,local_menos,6.5,0.767,1.3,,,
-2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Hándicap córners local +2.5,handicap_local,2.5,0.799,1.25,,,
-2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Visitante más de 2.5 córners,visitante_mas,2.5,0.796,1.26,,,
-2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Más de 7.5 córners en total,total_mas,7.5,0.783,1.28,,,
-2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Hándicap córners local -1.5,handicap_local,-1.5,0.818,1.22,,,
-2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Visitante menos de 4.5 córners,visitante_menos,4.5,0.805,1.24,,,
-2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Local más de 5.5 córners,local_mas,5.5,0.779,1.28,,,
-2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Más de 7.5 córners en total,total_mas,7.5,0.82,1.22,,,
-2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Hándicap córners visitante +2.5,handicap_visitante,2.5,0.766,1.31,,,
-2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Visitante más de 3.5 córners,visitante_mas,3.5,0.761,1.31,,,
-2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Más de 7.5 córners en total,total_mas,7.5,0.837,1.2,,,
-2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Local menos de 5.5 córners,local_menos,5.5,0.822,1.22,,,
-2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Visitante más de 4.5 córners,visitante_mas,4.5,0.811,1.23,,,
-2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Hándicap córners local +0.5,handicap_local,0.5,0.845,1.18,,,
-2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Local más de 3.5 córners,local_mas,3.5,0.841,1.19,,,
-2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Menos de 12.5 córners en total,total_menos,12.5,0.822,1.22,,,
-2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Menos de 12.5 córners en total,total_menos,12.5,0.825,1.21,,,
-2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Visitante más de 2.5 córners,visitante_mas,2.5,0.794,1.26,,,
-2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Local menos de 6.5 córners,local_menos,6.5,0.762,1.31,,,
-2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Local más de 3.5 córners,local_mas,3.5,0.829,1.21,,,
-2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Visitante menos de 5.5 córners,visitante_menos,5.5,0.826,1.21,,,
-2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Hándicap córners local +0.5,handicap_local,0.5,0.794,1.26,,,
-2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Visitante más de 4.5 córners,visitante_mas,4.5,0.845,1.18,,,
-2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Local menos de 4.5 córners,local_menos,4.5,0.838,1.19,,,
-2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Hándicap córners visitante -1.5,handicap_visitante,-1.5,0.813,1.23,,,
-2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Visitante más de 2.5 córners,visitante_mas,2.5,0.842,1.19,,,
-2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Menos de 12.5 córners en total,total_menos,12.5,0.781,1.28,,,
-2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Más de 7.5 córners en total,total_mas,7.5,0.762,1.31,,,
-2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Hándicap córners local +2.5,handicap_local,2.5,0.838,1.19,,,
-2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Local más de 3.5 córners,local_mas,3.5,0.792,1.26,,,
-2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Más de 7.5 córners en total,total_mas,7.5,0.792,1.26,,,
-2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Local más de 3.5 córners,local_mas,3.5,0.827,1.21,,,
-2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Hándicap córners local +1.5,handicap_local,1.5,0.823,1.22,,,
-2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Más de 7.5 córners en total,total_mas,7.5,0.793,1.26,,,
-2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Hándicap córners visitante +1.5,handicap_visitante,1.5,0.833,1.2,,,
-2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Menos de 12.5 córners en total,total_menos,12.5,0.819,1.22,,,
-2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Local menos de 5.5 córners,local_menos,5.5,0.81,1.23,,,
+2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Visitante más de 2.5 córners,visitante_mas,2.5,0.798,1.25,7.0,2.0,0.0
+2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Hándicap córners local +2.5,handicap_local,2.5,0.793,1.26,7.0,2.0,1.0
+2026-12-20 16:50,B1,2026-12-20,17:30,St. Gilloise,Club Brugge,5.51,4.7,10.2,Más de 7.5 córners en total,total_mas,7.5,0.777,1.29,7.0,2.0,1.0
+2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Menos de 12.5 córners en total,total_menos,12.5,0.839,1.19,5.0,8.0,0.0
+2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Visitante más de 2.5 córners,visitante_mas,2.5,0.832,1.2,5.0,8.0,1.0
+2026-12-20 16:50,G1,2026-12-20,17:30,Aris,AEK,4.32,5.04,9.36,Local menos de 6.5 córners,local_menos,6.5,0.829,1.21,5.0,8.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Hándicap córners local +2.5,handicap_local,2.5,0.848,1.18,6.0,1.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Menos de 12.5 córners en total,total_menos,12.5,0.804,1.24,6.0,1.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Alaves,Elche,5.66,4.12,9.78,Local más de 3.5 córners,local_mas,3.5,0.763,1.31,6.0,1.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Menos de 12.5 córners en total,total_menos,12.5,0.829,1.21,4.0,2.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Hándicap córners local +2.5,handicap_local,2.5,0.8,1.25,4.0,2.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,17:30,Getafe,Levante,5.13,4.35,9.48,Visitante más de 2.5 córners,visitante_mas,2.5,0.758,1.32,4.0,2.0,0.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Local más de 3.5 córners,local_mas,3.5,0.822,1.22,7.0,3.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Visitante menos de 5.5 córners,visitante_menos,5.5,0.819,1.22,7.0,3.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Andorra,Cadiz,6.27,3.62,9.89,Menos de 12.5 córners en total,total_menos,12.5,0.794,1.26,7.0,3.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Hándicap córners local +1.5,handicap_local,1.5,0.8,1.25,1.0,4.0,0.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Menos de 12.5 córners en total,total_menos,12.5,0.795,1.26,1.0,4.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,17:30,Sp Gijon,Leganes,5.87,4.01,9.88,Local más de 3.5 córners,local_mas,3.5,0.785,1.27,1.0,4.0,0.0
+2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Menos de 12.5 córners en total,total_menos,12.5,0.826,1.21,6.0,1.0,1.0
+2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Hándicap córners local +2.5,handicap_local,2.5,0.783,1.28,6.0,1.0,1.0
+2026-12-20 16:50,P1,2026-12-20,18:00,Estrela,Maritimo,5.05,4.47,9.52,Visitante más de 2.5 córners,visitante_mas,2.5,0.773,1.29,6.0,1.0,0.0
+2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Visitante más de 2.5 córners,visitante_mas,2.5,0.849,1.18,4.0,10.0,1.0
+2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Menos de 12.5 córners en total,total_menos,12.5,0.777,1.29,4.0,10.0,0.0
+2026-12-20 16:50,B1,2026-12-20,18:15,Westerlo,Gent,4.84,5.24,10.08,Local menos de 6.5 córners,local_menos,6.5,0.767,1.3,4.0,10.0,1.0
+2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Hándicap córners local +2.5,handicap_local,2.5,0.799,1.25,6.0,8.0,1.0
+2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Visitante más de 2.5 córners,visitante_mas,2.5,0.796,1.26,6.0,8.0,1.0
+2026-12-20 16:50,D1,2026-12-20,18:30,Schalke 04,M'gladbach,5.58,4.68,10.26,Más de 7.5 córners en total,total_mas,7.5,0.783,1.28,6.0,8.0,1.0
+2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Hándicap córners local -1.5,handicap_local,-1.5,0.818,1.22,13.0,1.0,1.0
+2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Visitante menos de 4.5 córners,visitante_menos,4.5,0.805,1.24,13.0,1.0,1.0
+2026-12-20 16:50,N1,2026-12-20,19:00,PSV Eindhoven,Zwolle,8.26,2.93,11.19,Local más de 5.5 córners,local_mas,5.5,0.779,1.28,13.0,1.0,1.0
+2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Más de 7.5 córners en total,total_mas,7.5,0.82,1.22,1.0,7.0,1.0
+2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Hándicap córners visitante +2.5,handicap_visitante,2.5,0.766,1.31,1.0,7.0,1.0
+2026-12-20 16:50,I1,2026-12-20,19:45,Atalanta,Napoli,5.11,5.62,10.74,Visitante más de 3.5 córners,visitante_mas,3.5,0.761,1.31,1.0,7.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Más de 7.5 córners en total,total_mas,7.5,0.837,1.2,4.0,6.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Local menos de 5.5 córners,local_menos,5.5,0.822,1.22,4.0,6.0,1.0
+2026-12-20 16:50,SP1,2026-12-20,20:00,La Coruna,Real Madrid,3.59,7.39,10.98,Visitante más de 4.5 córners,visitante_mas,4.5,0.811,1.23,4.0,6.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Hándicap córners local +0.5,handicap_local,0.5,0.845,1.18,9.0,1.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Local más de 3.5 córners,local_mas,3.5,0.841,1.19,9.0,1.0,1.0
+2026-12-20 16:50,SP2,2026-12-20,20:00,Castellon,Granada,6.5,3.07,9.57,Menos de 12.5 córners en total,total_menos,12.5,0.822,1.22,9.0,1.0,1.0
+2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Menos de 12.5 córners en total,total_menos,12.5,0.825,1.21,10.0,7.0,0.0
+2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Visitante más de 2.5 córners,visitante_mas,2.5,0.794,1.26,10.0,7.0,1.0
+2026-12-20 16:50,P1,2026-12-20,20:30,Santa Clara,Guimaraes,4.88,4.66,9.53,Local menos de 6.5 córners,local_menos,6.5,0.762,1.31,10.0,7.0,0.0
+2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Local más de 3.5 córners,local_mas,3.5,0.829,1.21,9.0,4.0,1.0
+2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Visitante menos de 5.5 córners,visitante_menos,5.5,0.826,1.21,9.0,4.0,1.0
+2026-12-20 16:50,T1,2026-12-21,17:00,Trabzonspor,Kocaelispor,6.35,3.57,9.92,Hándicap córners local +0.5,handicap_local,0.5,0.794,1.26,9.0,4.0,1.0
+2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Visitante más de 4.5 córners,visitante_mas,4.5,0.845,1.18,4.0,4.0,0.0
+2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Local menos de 4.5 córners,local_menos,4.5,0.838,1.19,4.0,4.0,1.0
+2026-12-20 16:50,P1,2026-12-21,18:45,Rio Ave,Benfica,2.71,7.82,10.53,Hándicap córners visitante -1.5,handicap_visitante,-1.5,0.813,1.23,4.0,4.0,0.0
+2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Visitante más de 2.5 córners,visitante_mas,2.5,0.842,1.19,4.0,4.0,1.0
+2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Menos de 12.5 córners en total,total_menos,12.5,0.781,1.28,4.0,4.0,1.0
+2026-12-20 16:50,SP2,2026-12-21,19:30,Celta B,Eldense,4.88,5.15,10.03,Más de 7.5 córners en total,total_mas,7.5,0.762,1.31,4.0,4.0,1.0
+2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Hándicap córners local +2.5,handicap_local,2.5,0.838,1.19,8.0,0.0,1.0
+2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Local más de 3.5 córners,local_mas,3.5,0.792,1.26,8.0,0.0,1.0
+2026-12-20 16:50,E0,2026-12-21,20:00,Chelsea,Aston Villa,5.94,4.43,10.37,Más de 7.5 córners en total,total_mas,7.5,0.792,1.26,8.0,0.0,1.0
+2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Local más de 3.5 córners,local_mas,3.5,0.827,1.21,5.0,3.0,1.0
+2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Hándicap córners local +1.5,handicap_local,1.5,0.823,1.22,5.0,3.0,1.0
+2026-12-20 16:50,SP1,2026-12-21,20:00,Ath Bilbao,Betis,6.33,4.06,10.39,Más de 7.5 córners en total,total_mas,7.5,0.793,1.26,5.0,3.0,1.0
+2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Hándicap córners visitante +1.5,handicap_visitante,1.5,0.833,1.2,0.0,12.0,1.0
+2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Menos de 12.5 córners en total,total_menos,12.5,0.819,1.22,0.0,12.0,1.0
+2026-12-20 16:50,P1,2026-12-21,20:45,Famalicao,Porto,3.68,5.92,9.61,Local menos de 5.5 córners,local_menos,5.5,0.81,1.23,0.0,12.0,1.0
+2026-12-22 10:45,P1,2026-12-22,18:45,Sp Braga,Academico Viseu,6.85,3.27,10.11,Hándicap córners local +0.5,handicap_local,0.5,0.848,1.18,,,
+2026-12-22 10:45,P1,2026-12-22,18:45,Sp Braga,Academico Viseu,6.85,3.27,10.11,Menos de 12.5 córners en total,total_menos,12.5,0.773,1.29,,,
+2026-12-22 10:45,P1,2026-12-22,18:45,Sp Braga,Academico Viseu,6.85,3.27,10.11,Más de 7.5 córners en total,total_mas,7.5,0.77,1.3,,,
+2026-12-22 10:45,E2,2026-12-22,19:45,Mansfield,Leyton Orient,5.68,4.19,9.87,Hándicap córners local +2.5,handicap_local,2.5,0.843,1.19,,,
+2026-12-22 10:45,E2,2026-12-22,19:45,Mansfield,Leyton Orient,5.68,4.19,9.87,Menos de 12.5 córners en total,total_menos,12.5,0.795,1.26,,,
+2026-12-22 10:45,E2,2026-12-22,19:45,Mansfield,Leyton Orient,5.68,4.19,9.87,Local más de 3.5 córners,local_mas,3.5,0.765,1.31,,,
+2026-12-22 10:45,P1,2026-12-22,20:45,Sp Lisbon,Estoril,7.57,2.89,10.46,Local más de 4.5 córners,local_mas,4.5,0.824,1.21,,,
+2026-12-22 10:45,P1,2026-12-22,20:45,Sp Lisbon,Estoril,7.57,2.89,10.46,Visitante menos de 4.5 córners,visitante_menos,4.5,0.812,1.23,,,
+2026-12-22 10:45,P1,2026-12-22,20:45,Sp Lisbon,Estoril,7.57,2.89,10.46,Más de 7.5 córners en total,total_mas,7.5,0.799,1.25,,,
+2026-12-22 10:45,G1,2026-12-23,18:00,Olympiakos,AEK,5.94,3.87,9.81,Hándicap córners local +1.5,handicap_local,1.5,0.816,1.23,,,
+2026-12-22 10:45,G1,2026-12-23,18:00,Olympiakos,AEK,5.94,3.87,9.81,Menos de 12.5 córners en total,total_menos,12.5,0.801,1.25,,,
+2026-12-22 10:45,G1,2026-12-23,18:00,Olympiakos,AEK,5.94,3.87,9.81,Local más de 3.5 córners,local_mas,3.5,0.792,1.26,,,

@@ -1,8 +1,23 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2026-12-21 17:36 UTC_
+_Actualizado: 2026-12-22 10:45 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
-Publicadas: **60** · Calificadas: **0** · Pendientes: **60**
+Publicadas: **72** · Calificadas: **60** · Pendientes: **12**
+
+Probabilidad media que dio el modelo: **80.7 %** · Acierto real: **81.7 %**
+
+Si el acierto real queda cerca de la probabilidad media, el modelo está bien calibrado.
+
+| familia | opciones | prob_media | acierto |
+|---|---|---|---|
+| Hándicap local | 11 | 81.3 % | 90.9 % |
+| Hándicap visitante | 3 | 80.4 % | 66.7 % |
+| Local más de | 8 | 80.5 % | 87.5 % |
+| Local menos de | 6 | 80.5 % | 83.3 % |
+| Total más de | 7 | 79.5 % | 100.0 % |
+| Total menos de | 11 | 81.0 % | 72.7 % |
+| Visitante más de | 11 | 80.5 % | 63.6 % |
+| Visitante menos de | 3 | 81.7 % | 100.0 % |
 
 ## 2. Backtest (temporadas pasadas, sin mirar el futuro)
 Temporadas evaluadas: 2425, 2526, 2627 · Partidos: 14208
