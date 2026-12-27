@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado: 2026-12-27 10:31 UTC_
+_Actualizado: 2026-12-27 17:27 UTC_
 
 **Prob.** = probabilidad estimada por el modelo. **Cuota mínima** = la cuota más baja a la que vale la pena apostar (1 ÷ prob.). Si tu casa paga menos que eso, a largo plazo pierdes aunque aciertes seguido.
 
