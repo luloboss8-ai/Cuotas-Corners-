@@ -1,121 +1,1721 @@
 liga,fecha,hora,local,visitante,mercado,prob,cuota_justa
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 7.5 córners en total,0.716,1.4
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 7.5 córners en total,0.284,3.52
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 8.5 córners en total,0.598,1.67
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 8.5 córners en total,0.402,2.49
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 9.5 córners en total,0.476,2.1
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 9.5 córners en total,0.524,1.91
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 10.5 córners en total,0.36,2.78
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 10.5 córners en total,0.64,1.56
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 11.5 córners en total,0.258,3.88
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 11.5 córners en total,0.742,1.35
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Más de 12.5 córners en total,0.176,5.68
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Menos de 12.5 córners en total,0.824,1.21
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local más de 3.5 córners,0.515,1.94
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local menos de 3.5 córners,0.485,2.06
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local más de 4.5 córners,0.35,2.86
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local menos de 4.5 córners,0.65,1.54
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local más de 5.5 córners,0.218,4.59
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local menos de 5.5 córners,0.782,1.28
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local más de 6.5 córners,0.123,8.13
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Local menos de 6.5 córners,0.877,1.14
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante más de 2.5 córners,0.881,1.14
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante menos de 2.5 córners,0.119,8.4
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante más de 3.5 córners,0.764,1.31
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante menos de 3.5 córners,0.236,4.24
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante más de 4.5 córners,0.623,1.61
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante menos de 4.5 córners,0.377,2.65
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante más de 5.5 córners,0.476,2.1
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Visitante menos de 5.5 córners,0.524,1.91
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local -2.5,0.133,7.52
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante +2.5,0.867,1.15
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local -1.5,0.2,5.0
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante +1.5,0.8,1.25
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local -0.5,0.282,3.55
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante +0.5,0.718,1.39
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local +0.5,0.376,2.66
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante -0.5,0.624,1.6
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local +1.5,0.475,2.11
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante -1.5,0.525,1.9
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners local +2.5,0.575,1.74
-P1,2026-12-28,18:00,Maritimo,Sp Braga,Hándicap córners visitante -2.5,0.425,2.35
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 7.5 córners en total,0.703,1.42
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 7.5 córners en total,0.297,3.37
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 8.5 córners en total,0.584,1.71
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 8.5 córners en total,0.416,2.4
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 9.5 córners en total,0.461,2.17
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 9.5 córners en total,0.539,1.86
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 10.5 córners en total,0.345,2.9
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 10.5 córners en total,0.655,1.53
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 11.5 córners en total,0.246,4.07
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 11.5 córners en total,0.754,1.33
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Más de 12.5 córners en total,0.166,6.02
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Menos de 12.5 córners en total,0.834,1.2
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local más de 3.5 córners,0.737,1.36
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local menos de 3.5 córners,0.263,3.8
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local más de 4.5 córners,0.59,1.69
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local menos de 4.5 córners,0.41,2.44
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local más de 5.5 córners,0.442,2.26
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local menos de 5.5 córners,0.558,1.79
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local más de 6.5 córners,0.31,3.23
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Local menos de 6.5 córners,0.69,1.45
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante más de 2.5 córners,0.711,1.41
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante menos de 2.5 córners,0.289,3.46
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante más de 3.5 córners,0.534,1.87
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante menos de 3.5 córners,0.466,2.15
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante más de 4.5 córners,0.368,2.72
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante menos de 4.5 córners,0.632,1.58
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante más de 5.5 córners,0.232,4.31
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Visitante menos de 5.5 córners,0.768,1.3
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local -2.5,0.389,2.57
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante +2.5,0.611,1.64
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local -1.5,0.488,2.05
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante +1.5,0.512,1.95
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local -0.5,0.589,1.7
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante +0.5,0.411,2.43
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local +0.5,0.686,1.46
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante -0.5,0.314,3.18
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local +1.5,0.773,1.29
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante -1.5,0.227,4.41
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners local +2.5,0.846,1.18
-P1,2026-12-28,18:45,Gil Vicente,Arouca,Hándicap córners visitante -2.5,0.154,6.49
-P1,2026-12-28,20:45,Porto,Nacional,Más de 7.5 córners en total,0.831,1.2
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 7.5 córners en total,0.169,5.92
-P1,2026-12-28,20:45,Porto,Nacional,Más de 8.5 córners en total,0.738,1.36
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 8.5 córners en total,0.262,3.82
-P1,2026-12-28,20:45,Porto,Nacional,Más de 9.5 córners en total,0.631,1.58
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 9.5 córners en total,0.369,2.71
-P1,2026-12-28,20:45,Porto,Nacional,Más de 10.5 córners en total,0.517,1.93
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 10.5 córners en total,0.483,2.07
-P1,2026-12-28,20:45,Porto,Nacional,Más de 11.5 córners en total,0.405,2.47
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 11.5 córners en total,0.595,1.68
-P1,2026-12-28,20:45,Porto,Nacional,Más de 12.5 córners en total,0.303,3.3
-P1,2026-12-28,20:45,Porto,Nacional,Menos de 12.5 córners en total,0.697,1.43
-P1,2026-12-28,20:45,Porto,Nacional,Local más de 3.5 córners,0.943,1.06
-P1,2026-12-28,20:45,Porto,Nacional,Local menos de 3.5 córners,0.057,17.54
-P1,2026-12-28,20:45,Porto,Nacional,Local más de 4.5 córners,0.881,1.14
-P1,2026-12-28,20:45,Porto,Nacional,Local menos de 4.5 córners,0.119,8.4
-P1,2026-12-28,20:45,Porto,Nacional,Local más de 5.5 córners,0.793,1.26
-P1,2026-12-28,20:45,Porto,Nacional,Local menos de 5.5 córners,0.207,4.83
-P1,2026-12-28,20:45,Porto,Nacional,Local más de 6.5 córners,0.685,1.46
-P1,2026-12-28,20:45,Porto,Nacional,Local menos de 6.5 córners,0.315,3.17
-P1,2026-12-28,20:45,Porto,Nacional,Visitante más de 2.5 córners,0.435,2.3
-P1,2026-12-28,20:45,Porto,Nacional,Visitante menos de 2.5 córners,0.565,1.77
-P1,2026-12-28,20:45,Porto,Nacional,Visitante más de 3.5 córners,0.252,3.97
-P1,2026-12-28,20:45,Porto,Nacional,Visitante menos de 3.5 córners,0.748,1.34
-P1,2026-12-28,20:45,Porto,Nacional,Visitante más de 4.5 córners,0.129,7.75
-P1,2026-12-28,20:45,Porto,Nacional,Visitante menos de 4.5 córners,0.871,1.15
-P1,2026-12-28,20:45,Porto,Nacional,Visitante más de 5.5 córners,0.058,17.24
-P1,2026-12-28,20:45,Porto,Nacional,Visitante menos de 5.5 córners,0.942,1.06
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local -2.5,0.794,1.26
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante +2.5,0.206,4.85
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local -1.5,0.862,1.16
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante +1.5,0.138,7.25
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local -0.5,0.914,1.09
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante +0.5,0.086,11.63
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local +0.5,0.951,1.05
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante -0.5,0.049,20.41
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local +1.5,0.974,1.03
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante -1.5,0.026,38.46
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners local +2.5,0.987,1.01
-P1,2026-12-28,20:45,Porto,Nacional,Hándicap córners visitante -2.5,0.013,76.92
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 7.5 córners en total,0.743,1.35
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 7.5 córners en total,0.257,3.89
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 8.5 córners en total,0.63,1.59
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 8.5 córners en total,0.37,2.7
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 9.5 córners en total,0.51,1.96
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 9.5 córners en total,0.49,2.04
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 10.5 córners en total,0.393,2.54
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 10.5 córners en total,0.607,1.65
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 11.5 córners en total,0.288,3.47
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 11.5 córners en total,0.712,1.4
+E1,2026-12-29,18:00,Wrexham,Blackburn,Más de 12.5 córners en total,0.2,5.0
+E1,2026-12-29,18:00,Wrexham,Blackburn,Menos de 12.5 córners en total,0.8,1.25
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local más de 3.5 córners,0.78,1.28
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local menos de 3.5 córners,0.22,4.55
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local más de 4.5 córners,0.643,1.56
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local menos de 4.5 córners,0.357,2.8
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local más de 5.5 córners,0.499,2.0
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local menos de 5.5 córners,0.501,2.0
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local más de 6.5 córners,0.364,2.75
+E1,2026-12-29,18:00,Wrexham,Blackburn,Local menos de 6.5 córners,0.636,1.57
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante más de 2.5 córners,0.712,1.4
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante menos de 2.5 córners,0.288,3.47
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante más de 3.5 córners,0.536,1.87
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante menos de 3.5 córners,0.464,2.16
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante más de 4.5 córners,0.37,2.7
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante menos de 4.5 córners,0.63,1.59
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante más de 5.5 córners,0.234,4.27
+E1,2026-12-29,18:00,Wrexham,Blackburn,Visitante menos de 5.5 córners,0.766,1.31
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local -2.5,0.428,2.34
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante +2.5,0.572,1.75
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local -1.5,0.527,1.9
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante +1.5,0.473,2.11
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local -0.5,0.625,1.6
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante +0.5,0.375,2.67
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local +0.5,0.717,1.39
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante -0.5,0.283,3.53
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local +1.5,0.798,1.25
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante -1.5,0.202,4.95
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners local +2.5,0.865,1.16
+E1,2026-12-29,18:00,Wrexham,Blackburn,Hándicap córners visitante -2.5,0.135,7.41
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 7.5 córners en total,0.743,1.35
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 7.5 córners en total,0.257,3.89
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 8.5 córners en total,0.629,1.59
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 8.5 córners en total,0.371,2.7
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 9.5 córners en total,0.509,1.96
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 9.5 córners en total,0.491,2.04
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 10.5 córners en total,0.392,2.55
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 10.5 córners en total,0.608,1.64
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 11.5 córners en total,0.287,3.48
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 11.5 córners en total,0.713,1.4
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Más de 12.5 córners en total,0.2,5.0
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Menos de 12.5 córners en total,0.8,1.25
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local más de 3.5 córners,0.652,1.53
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local menos de 3.5 córners,0.348,2.87
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local más de 4.5 córners,0.492,2.03
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local menos de 4.5 córners,0.508,1.97
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local más de 5.5 córners,0.345,2.9
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local menos de 5.5 córners,0.655,1.53
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local más de 6.5 córners,0.224,4.46
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Local menos de 6.5 córners,0.776,1.29
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante más de 2.5 córners,0.833,1.2
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante menos de 2.5 córners,0.167,5.99
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante más de 3.5 córners,0.693,1.44
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante menos de 3.5 córners,0.307,3.26
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante más de 4.5 córners,0.537,1.86
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante menos de 4.5 córners,0.463,2.16
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante más de 5.5 córners,0.388,2.58
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Visitante menos de 5.5 córners,0.612,1.63
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local -2.5,0.241,4.15
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante +2.5,0.759,1.32
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local -1.5,0.326,3.07
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante +1.5,0.674,1.48
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local -0.5,0.421,2.38
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante +0.5,0.579,1.73
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local +0.5,0.52,1.92
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante -0.5,0.48,2.08
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local +1.5,0.617,1.62
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante -1.5,0.383,2.61
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners local +2.5,0.709,1.41
+P1,2026-12-29,18:45,Casa Pia,Famalicao,Hándicap córners visitante -2.5,0.291,3.44
+E0,2026-12-29,19:30,Hull,Leeds,Más de 7.5 córners en total,0.734,1.36
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 7.5 córners en total,0.266,3.76
+E0,2026-12-29,19:30,Hull,Leeds,Más de 8.5 córners en total,0.618,1.62
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 8.5 córners en total,0.382,2.62
+E0,2026-12-29,19:30,Hull,Leeds,Más de 9.5 córners en total,0.497,2.01
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 9.5 córners en total,0.503,1.99
+E0,2026-12-29,19:30,Hull,Leeds,Más de 10.5 córners en total,0.38,2.63
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 10.5 córners en total,0.62,1.61
+E0,2026-12-29,19:30,Hull,Leeds,Más de 11.5 córners en total,0.277,3.61
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 11.5 córners en total,0.723,1.38
+E0,2026-12-29,19:30,Hull,Leeds,Más de 12.5 córners en total,0.191,5.24
+E0,2026-12-29,19:30,Hull,Leeds,Menos de 12.5 córners en total,0.809,1.24
+E0,2026-12-29,19:30,Hull,Leeds,Local más de 3.5 córners,0.551,1.81
+E0,2026-12-29,19:30,Hull,Leeds,Local menos de 3.5 córners,0.449,2.23
+E0,2026-12-29,19:30,Hull,Leeds,Local más de 4.5 córners,0.386,2.59
+E0,2026-12-29,19:30,Hull,Leeds,Local menos de 4.5 córners,0.614,1.63
+E0,2026-12-29,19:30,Hull,Leeds,Local más de 5.5 córners,0.248,4.03
+E0,2026-12-29,19:30,Hull,Leeds,Local menos de 5.5 córners,0.752,1.33
+E0,2026-12-29,19:30,Hull,Leeds,Local más de 6.5 córners,0.146,6.85
+E0,2026-12-29,19:30,Hull,Leeds,Local menos de 6.5 córners,0.854,1.17
+E0,2026-12-29,19:30,Hull,Leeds,Visitante más de 2.5 córners,0.879,1.14
+E0,2026-12-29,19:30,Hull,Leeds,Visitante menos de 2.5 córners,0.121,8.26
+E0,2026-12-29,19:30,Hull,Leeds,Visitante más de 3.5 córners,0.761,1.31
+E0,2026-12-29,19:30,Hull,Leeds,Visitante menos de 3.5 córners,0.239,4.18
+E0,2026-12-29,19:30,Hull,Leeds,Visitante más de 4.5 córners,0.618,1.62
+E0,2026-12-29,19:30,Hull,Leeds,Visitante menos de 4.5 córners,0.382,2.62
+E0,2026-12-29,19:30,Hull,Leeds,Visitante más de 5.5 córners,0.471,2.12
+E0,2026-12-29,19:30,Hull,Leeds,Visitante menos de 5.5 córners,0.529,1.89
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local -2.5,0.151,6.62
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante +2.5,0.849,1.18
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local -1.5,0.222,4.5
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante +1.5,0.778,1.29
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local -0.5,0.306,3.27
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante +0.5,0.694,1.44
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local +0.5,0.4,2.5
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante -0.5,0.6,1.67
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local +1.5,0.499,2.0
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante -1.5,0.501,2.0
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners local +2.5,0.598,1.67
+E0,2026-12-29,19:30,Hull,Leeds,Hándicap córners visitante -2.5,0.402,2.49
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 7.5 córners en total,0.751,1.33
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 7.5 córners en total,0.249,4.02
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 8.5 córners en total,0.639,1.56
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 8.5 córners en total,0.361,2.77
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 9.5 córners en total,0.519,1.93
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 9.5 córners en total,0.481,2.08
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 10.5 córners en total,0.402,2.49
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 10.5 córners en total,0.598,1.67
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 11.5 córners en total,0.296,3.38
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 11.5 córners en total,0.704,1.42
+E0,2026-12-29,19:30,Tottenham,Brighton,Más de 12.5 córners en total,0.208,4.81
+E0,2026-12-29,19:30,Tottenham,Brighton,Menos de 12.5 córners en total,0.792,1.26
+E0,2026-12-29,19:30,Tottenham,Brighton,Local más de 3.5 córners,0.696,1.44
+E0,2026-12-29,19:30,Tottenham,Brighton,Local menos de 3.5 córners,0.304,3.29
+E0,2026-12-29,19:30,Tottenham,Brighton,Local más de 4.5 córners,0.541,1.85
+E0,2026-12-29,19:30,Tottenham,Brighton,Local menos de 4.5 córners,0.459,2.18
+E0,2026-12-29,19:30,Tottenham,Brighton,Local más de 5.5 córners,0.393,2.54
+E0,2026-12-29,19:30,Tottenham,Brighton,Local menos de 5.5 córners,0.607,1.65
+E0,2026-12-29,19:30,Tottenham,Brighton,Local más de 6.5 córners,0.265,3.77
+E0,2026-12-29,19:30,Tottenham,Brighton,Local menos de 6.5 córners,0.735,1.36
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante más de 2.5 córners,0.811,1.23
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante menos de 2.5 córners,0.189,5.29
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante más de 3.5 córners,0.662,1.51
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante menos de 3.5 córners,0.338,2.96
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante más de 4.5 córners,0.502,1.99
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante menos de 4.5 córners,0.498,2.01
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante más de 5.5 córners,0.353,2.83
+E0,2026-12-29,19:30,Tottenham,Brighton,Visitante menos de 5.5 córners,0.647,1.55
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local -2.5,0.287,3.48
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante +2.5,0.713,1.4
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local -1.5,0.378,2.65
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante +1.5,0.622,1.61
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local -0.5,0.475,2.11
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante +0.5,0.525,1.9
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local +0.5,0.573,1.75
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante -0.5,0.427,2.34
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local +1.5,0.668,1.5
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante -1.5,0.332,3.01
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners local +2.5,0.754,1.33
+E0,2026-12-29,19:30,Tottenham,Brighton,Hándicap córners visitante -2.5,0.246,4.07
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 7.5 córners en total,0.768,1.3
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 7.5 córners en total,0.232,4.31
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 8.5 córners en total,0.659,1.52
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 8.5 córners en total,0.341,2.93
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 9.5 córners en total,0.541,1.85
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 9.5 córners en total,0.459,2.18
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 10.5 córners en total,0.424,2.36
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 10.5 córners en total,0.576,1.74
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 11.5 córners en total,0.316,3.16
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 11.5 córners en total,0.684,1.46
+E1,2026-12-29,19:45,Bristol City,Stoke,Más de 12.5 córners en total,0.225,4.44
+E1,2026-12-29,19:45,Bristol City,Stoke,Menos de 12.5 córners en total,0.775,1.29
+E1,2026-12-29,19:45,Bristol City,Stoke,Local más de 3.5 córners,0.685,1.46
+E1,2026-12-29,19:45,Bristol City,Stoke,Local menos de 3.5 córners,0.315,3.17
+E1,2026-12-29,19:45,Bristol City,Stoke,Local más de 4.5 córners,0.529,1.89
+E1,2026-12-29,19:45,Bristol City,Stoke,Local menos de 4.5 córners,0.471,2.12
+E1,2026-12-29,19:45,Bristol City,Stoke,Local más de 5.5 córners,0.381,2.62
+E1,2026-12-29,19:45,Bristol City,Stoke,Local menos de 5.5 córners,0.619,1.62
+E1,2026-12-29,19:45,Bristol City,Stoke,Local más de 6.5 córners,0.255,3.92
+E1,2026-12-29,19:45,Bristol City,Stoke,Local menos de 6.5 córners,0.745,1.34
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante más de 2.5 córners,0.836,1.2
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante menos de 2.5 córners,0.164,6.1
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante más de 3.5 córners,0.698,1.43
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante menos de 3.5 córners,0.302,3.31
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante más de 4.5 córners,0.542,1.85
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante menos de 4.5 córners,0.458,2.18
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante más de 5.5 córners,0.393,2.54
+E1,2026-12-29,19:45,Bristol City,Stoke,Visitante menos de 5.5 córners,0.607,1.65
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local -2.5,0.26,3.85
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante +2.5,0.74,1.35
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local -1.5,0.347,2.88
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante +1.5,0.653,1.53
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local -0.5,0.442,2.26
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante +0.5,0.558,1.79
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local +0.5,0.539,1.86
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante -0.5,0.461,2.17
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local +1.5,0.635,1.57
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante -1.5,0.365,2.74
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners local +2.5,0.724,1.38
+E1,2026-12-29,19:45,Bristol City,Stoke,Hándicap córners visitante -2.5,0.276,3.62
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 7.5 córners en total,0.764,1.31
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 7.5 córners en total,0.236,4.24
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 8.5 córners en total,0.655,1.53
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 8.5 córners en total,0.345,2.9
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 9.5 córners en total,0.536,1.87
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 9.5 córners en total,0.464,2.16
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 10.5 córners en total,0.419,2.39
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 10.5 córners en total,0.581,1.72
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 11.5 córners en total,0.312,3.21
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 11.5 córners en total,0.688,1.45
+E1,2026-12-29,19:45,Burnley,Lincoln,Más de 12.5 córners en total,0.22,4.55
+E1,2026-12-29,19:45,Burnley,Lincoln,Menos de 12.5 córners en total,0.78,1.28
+E1,2026-12-29,19:45,Burnley,Lincoln,Local más de 3.5 córners,0.765,1.31
+E1,2026-12-29,19:45,Burnley,Lincoln,Local menos de 3.5 córners,0.235,4.26
+E1,2026-12-29,19:45,Burnley,Lincoln,Local más de 4.5 córners,0.625,1.6
+E1,2026-12-29,19:45,Burnley,Lincoln,Local menos de 4.5 córners,0.375,2.67
+E1,2026-12-29,19:45,Burnley,Lincoln,Local más de 5.5 córners,0.479,2.09
+E1,2026-12-29,19:45,Burnley,Lincoln,Local menos de 5.5 córners,0.521,1.92
+E1,2026-12-29,19:45,Burnley,Lincoln,Local más de 6.5 córners,0.344,2.91
+E1,2026-12-29,19:45,Burnley,Lincoln,Local menos de 6.5 córners,0.656,1.52
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante más de 2.5 córners,0.761,1.31
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante menos de 2.5 córners,0.239,4.18
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante más de 3.5 córners,0.595,1.68
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante menos de 3.5 córners,0.405,2.47
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante más de 4.5 córners,0.43,2.33
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante menos de 4.5 córners,0.57,1.75
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante más de 5.5 córners,0.286,3.5
+E1,2026-12-29,19:45,Burnley,Lincoln,Visitante menos de 5.5 córners,0.714,1.4
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local -2.5,0.381,2.62
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante +2.5,0.619,1.62
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local -1.5,0.477,2.1
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante +1.5,0.523,1.91
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local -0.5,0.575,1.74
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante +0.5,0.425,2.35
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local +0.5,0.67,1.49
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante -0.5,0.33,3.03
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local +1.5,0.756,1.32
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante -1.5,0.244,4.1
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners local +2.5,0.829,1.21
+E1,2026-12-29,19:45,Burnley,Lincoln,Hándicap córners visitante -2.5,0.171,5.85
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 7.5 córners en total,0.741,1.35
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 7.5 córners en total,0.259,3.86
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 8.5 córners en total,0.627,1.59
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 8.5 córners en total,0.373,2.68
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 9.5 córners en total,0.507,1.97
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 9.5 córners en total,0.493,2.03
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 10.5 córners en total,0.39,2.56
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 10.5 córners en total,0.61,1.64
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 11.5 córners en total,0.285,3.51
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 11.5 córners en total,0.715,1.4
+E1,2026-12-29,19:45,Derby,Sheffield United,Más de 12.5 córners en total,0.198,5.05
+E1,2026-12-29,19:45,Derby,Sheffield United,Menos de 12.5 córners en total,0.802,1.25
+E1,2026-12-29,19:45,Derby,Sheffield United,Local más de 3.5 córners,0.642,1.56
+E1,2026-12-29,19:45,Derby,Sheffield United,Local menos de 3.5 córners,0.358,2.79
+E1,2026-12-29,19:45,Derby,Sheffield United,Local más de 4.5 córners,0.48,2.08
+E1,2026-12-29,19:45,Derby,Sheffield United,Local menos de 4.5 córners,0.52,1.92
+E1,2026-12-29,19:45,Derby,Sheffield United,Local más de 5.5 córners,0.334,2.99
+E1,2026-12-29,19:45,Derby,Sheffield United,Local menos de 5.5 córners,0.666,1.5
+E1,2026-12-29,19:45,Derby,Sheffield United,Local más de 6.5 córners,0.214,4.67
+E1,2026-12-29,19:45,Derby,Sheffield United,Local menos de 6.5 córners,0.786,1.27
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante más de 2.5 córners,0.838,1.19
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante menos de 2.5 córners,0.162,6.17
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante más de 3.5 córners,0.7,1.43
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante menos de 3.5 córners,0.3,3.33
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante más de 4.5 córners,0.546,1.83
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante menos de 4.5 córners,0.454,2.2
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante más de 5.5 córners,0.396,2.53
+E1,2026-12-29,19:45,Derby,Sheffield United,Visitante menos de 5.5 córners,0.604,1.66
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local -2.5,0.23,4.35
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante +2.5,0.77,1.3
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local -1.5,0.314,3.18
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante +1.5,0.686,1.46
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local -0.5,0.408,2.45
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante +0.5,0.592,1.69
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local +0.5,0.507,1.97
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante -0.5,0.493,2.03
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local +1.5,0.605,1.65
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante -1.5,0.395,2.53
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners local +2.5,0.698,1.43
+E1,2026-12-29,19:45,Derby,Sheffield United,Hándicap córners visitante -2.5,0.302,3.31
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 7.5 córners en total,0.784,1.28
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 7.5 córners en total,0.216,4.63
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 8.5 córners en total,0.679,1.47
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 8.5 córners en total,0.321,3.12
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 9.5 córners en total,0.563,1.78
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 9.5 córners en total,0.437,2.29
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 10.5 córners en total,0.446,2.24
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 10.5 córners en total,0.554,1.81
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 11.5 córners en total,0.337,2.97
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 11.5 córners en total,0.663,1.51
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Más de 12.5 córners en total,0.243,4.12
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Menos de 12.5 córners en total,0.757,1.32
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local más de 3.5 córners,0.858,1.17
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local menos de 3.5 córners,0.142,7.04
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local más de 4.5 córners,0.747,1.34
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local menos de 4.5 córners,0.253,3.95
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local más de 5.5 córners,0.618,1.62
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local menos de 5.5 córners,0.382,2.62
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local más de 6.5 córners,0.484,2.07
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Local menos de 6.5 córners,0.516,1.94
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante más de 2.5 córners,0.646,1.55
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante menos de 2.5 córners,0.354,2.82
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante más de 3.5 córners,0.459,2.18
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante menos de 3.5 córners,0.541,1.85
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante más de 4.5 córners,0.297,3.37
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante menos de 4.5 córners,0.703,1.42
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante más de 5.5 córners,0.174,5.75
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Visitante menos de 5.5 córners,0.826,1.21
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local -2.5,0.556,1.8
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante +2.5,0.444,2.25
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local -1.5,0.651,1.54
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante +1.5,0.349,2.87
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local -0.5,0.739,1.35
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante +0.5,0.261,3.83
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local +0.5,0.816,1.23
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante -0.5,0.184,5.43
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local +1.5,0.879,1.14
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante -1.5,0.121,8.26
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners local +2.5,0.926,1.08
+E1,2026-12-29,19:45,Middlesbrough,Bolton,Hándicap córners visitante -2.5,0.074,13.51
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 7.5 córners en total,0.769,1.3
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 7.5 córners en total,0.231,4.33
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 8.5 córners en total,0.66,1.52
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 8.5 córners en total,0.34,2.94
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 9.5 córners en total,0.542,1.85
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 9.5 córners en total,0.458,2.18
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 10.5 córners en total,0.425,2.35
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 10.5 córners en total,0.575,1.74
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 11.5 córners en total,0.317,3.15
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 11.5 córners en total,0.683,1.46
+E1,2026-12-29,19:45,Millwall,Portsmouth,Más de 12.5 córners en total,0.225,4.44
+E1,2026-12-29,19:45,Millwall,Portsmouth,Menos de 12.5 córners en total,0.775,1.29
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local más de 3.5 córners,0.776,1.29
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local menos de 3.5 córners,0.224,4.46
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local más de 4.5 córners,0.638,1.57
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local menos de 4.5 córners,0.362,2.76
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local más de 5.5 córners,0.493,2.03
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local menos de 5.5 córners,0.507,1.97
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local más de 6.5 córners,0.358,2.79
+E1,2026-12-29,19:45,Millwall,Portsmouth,Local menos de 6.5 córners,0.642,1.56
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante más de 2.5 córners,0.755,1.32
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante menos de 2.5 córners,0.245,4.08
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante más de 3.5 córners,0.588,1.7
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante menos de 3.5 córners,0.412,2.43
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante más de 4.5 córners,0.422,2.37
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante menos de 4.5 córners,0.578,1.73
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante más de 5.5 córners,0.279,3.58
+E1,2026-12-29,19:45,Millwall,Portsmouth,Visitante menos de 5.5 córners,0.721,1.39
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local -2.5,0.395,2.53
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante +2.5,0.605,1.65
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local -1.5,0.492,2.03
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante +1.5,0.508,1.97
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local -0.5,0.589,1.7
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante +0.5,0.411,2.43
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local +0.5,0.682,1.47
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante -0.5,0.318,3.14
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local +1.5,0.767,1.3
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante -1.5,0.233,4.29
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners local +2.5,0.838,1.19
+E1,2026-12-29,19:45,Millwall,Portsmouth,Hándicap córners visitante -2.5,0.162,6.17
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 7.5 córners en total,0.788,1.27
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 7.5 córners en total,0.212,4.72
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 8.5 córners en total,0.684,1.46
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 8.5 córners en total,0.316,3.16
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 9.5 córners en total,0.569,1.76
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 9.5 córners en total,0.431,2.32
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 10.5 córners en total,0.452,2.21
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 10.5 córners en total,0.548,1.82
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 11.5 córners en total,0.342,2.92
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 11.5 córners en total,0.658,1.52
+E1,2026-12-29,19:45,Norwich,Charlton,Más de 12.5 córners en total,0.247,4.05
+E1,2026-12-29,19:45,Norwich,Charlton,Menos de 12.5 córners en total,0.753,1.33
+E1,2026-12-29,19:45,Norwich,Charlton,Local más de 3.5 córners,0.849,1.18
+E1,2026-12-29,19:45,Norwich,Charlton,Local menos de 3.5 córners,0.151,6.62
+E1,2026-12-29,19:45,Norwich,Charlton,Local más de 4.5 córners,0.735,1.36
+E1,2026-12-29,19:45,Norwich,Charlton,Local menos de 4.5 córners,0.265,3.77
+E1,2026-12-29,19:45,Norwich,Charlton,Local más de 5.5 córners,0.603,1.66
+E1,2026-12-29,19:45,Norwich,Charlton,Local menos de 5.5 córners,0.397,2.52
+E1,2026-12-29,19:45,Norwich,Charlton,Local más de 6.5 córners,0.469,2.13
+E1,2026-12-29,19:45,Norwich,Charlton,Local menos de 6.5 córners,0.531,1.88
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante más de 2.5 córners,0.672,1.49
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante menos de 2.5 córners,0.328,3.05
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante más de 3.5 córners,0.489,2.04
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante menos de 3.5 córners,0.511,1.96
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante más de 4.5 córners,0.324,3.09
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante menos de 4.5 córners,0.676,1.48
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante más de 5.5 córners,0.196,5.1
+E1,2026-12-29,19:45,Norwich,Charlton,Visitante menos de 5.5 córners,0.804,1.24
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local -2.5,0.53,1.89
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante +2.5,0.47,2.13
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local -1.5,0.625,1.6
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante +1.5,0.375,2.67
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local -0.5,0.715,1.4
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante +0.5,0.285,3.51
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local +0.5,0.796,1.26
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante -0.5,0.204,4.9
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local +1.5,0.862,1.16
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante -1.5,0.138,7.25
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners local +2.5,0.913,1.1
+E1,2026-12-29,19:45,Norwich,Charlton,Hándicap córners visitante -2.5,0.087,11.49
+E1,2026-12-29,19:45,Swansea,QPR,Más de 7.5 córners en total,0.788,1.27
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 7.5 córners en total,0.212,4.72
+E1,2026-12-29,19:45,Swansea,QPR,Más de 8.5 córners en total,0.684,1.46
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 8.5 córners en total,0.316,3.16
+E1,2026-12-29,19:45,Swansea,QPR,Más de 9.5 córners en total,0.568,1.76
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 9.5 córners en total,0.432,2.31
+E1,2026-12-29,19:45,Swansea,QPR,Más de 10.5 córners en total,0.451,2.22
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 10.5 córners en total,0.549,1.82
+E1,2026-12-29,19:45,Swansea,QPR,Más de 11.5 córners en total,0.342,2.92
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 11.5 córners en total,0.658,1.52
+E1,2026-12-29,19:45,Swansea,QPR,Más de 12.5 córners en total,0.247,4.05
+E1,2026-12-29,19:45,Swansea,QPR,Menos de 12.5 córners en total,0.753,1.33
+E1,2026-12-29,19:45,Swansea,QPR,Local más de 3.5 córners,0.774,1.29
+E1,2026-12-29,19:45,Swansea,QPR,Local menos de 3.5 córners,0.226,4.42
+E1,2026-12-29,19:45,Swansea,QPR,Local más de 4.5 córners,0.635,1.57
+E1,2026-12-29,19:45,Swansea,QPR,Local menos de 4.5 córners,0.365,2.74
+E1,2026-12-29,19:45,Swansea,QPR,Local más de 5.5 córners,0.49,2.04
+E1,2026-12-29,19:45,Swansea,QPR,Local menos de 5.5 córners,0.51,1.96
+E1,2026-12-29,19:45,Swansea,QPR,Local más de 6.5 córners,0.355,2.82
+E1,2026-12-29,19:45,Swansea,QPR,Local menos de 6.5 córners,0.645,1.55
+E1,2026-12-29,19:45,Swansea,QPR,Visitante más de 2.5 córners,0.784,1.28
+E1,2026-12-29,19:45,Swansea,QPR,Visitante menos de 2.5 córners,0.216,4.63
+E1,2026-12-29,19:45,Swansea,QPR,Visitante más de 3.5 córners,0.626,1.6
+E1,2026-12-29,19:45,Swansea,QPR,Visitante menos de 3.5 córners,0.374,2.67
+E1,2026-12-29,19:45,Swansea,QPR,Visitante más de 4.5 córners,0.462,2.16
+E1,2026-12-29,19:45,Swansea,QPR,Visitante menos de 4.5 córners,0.538,1.86
+E1,2026-12-29,19:45,Swansea,QPR,Visitante más de 5.5 córners,0.316,3.16
+E1,2026-12-29,19:45,Swansea,QPR,Visitante menos de 5.5 córners,0.684,1.46
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local -2.5,0.372,2.69
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante +2.5,0.628,1.59
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local -1.5,0.466,2.15
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante +1.5,0.534,1.87
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local -0.5,0.563,1.78
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante +0.5,0.437,2.29
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local +0.5,0.656,1.52
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante -0.5,0.344,2.91
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local +1.5,0.743,1.35
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante -1.5,0.257,3.89
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners local +2.5,0.817,1.22
+E1,2026-12-29,19:45,Swansea,QPR,Hándicap córners visitante -2.5,0.183,5.46
+E1,2026-12-29,19:45,Watford,Wolves,Más de 7.5 córners en total,0.765,1.31
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 7.5 córners en total,0.235,4.26
+E1,2026-12-29,19:45,Watford,Wolves,Más de 8.5 córners en total,0.656,1.52
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 8.5 córners en total,0.344,2.91
+E1,2026-12-29,19:45,Watford,Wolves,Más de 9.5 córners en total,0.538,1.86
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 9.5 córners en total,0.462,2.16
+E1,2026-12-29,19:45,Watford,Wolves,Más de 10.5 córners en total,0.42,2.38
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 10.5 córners en total,0.58,1.72
+E1,2026-12-29,19:45,Watford,Wolves,Más de 11.5 córners en total,0.313,3.19
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 11.5 córners en total,0.687,1.46
+E1,2026-12-29,19:45,Watford,Wolves,Más de 12.5 córners en total,0.222,4.5
+E1,2026-12-29,19:45,Watford,Wolves,Menos de 12.5 córners en total,0.778,1.29
+E1,2026-12-29,19:45,Watford,Wolves,Local más de 3.5 córners,0.533,1.88
+E1,2026-12-29,19:45,Watford,Wolves,Local menos de 3.5 córners,0.467,2.14
+E1,2026-12-29,19:45,Watford,Wolves,Local más de 4.5 córners,0.368,2.72
+E1,2026-12-29,19:45,Watford,Wolves,Local menos de 4.5 córners,0.632,1.58
+E1,2026-12-29,19:45,Watford,Wolves,Local más de 5.5 córners,0.233,4.29
+E1,2026-12-29,19:45,Watford,Wolves,Local menos de 5.5 córners,0.767,1.3
+E1,2026-12-29,19:45,Watford,Wolves,Local más de 6.5 córners,0.134,7.46
+E1,2026-12-29,19:45,Watford,Wolves,Local menos de 6.5 córners,0.866,1.15
+E1,2026-12-29,19:45,Watford,Wolves,Visitante más de 2.5 córners,0.907,1.1
+E1,2026-12-29,19:45,Watford,Wolves,Visitante menos de 2.5 córners,0.093,10.75
+E1,2026-12-29,19:45,Watford,Wolves,Visitante más de 3.5 córners,0.806,1.24
+E1,2026-12-29,19:45,Watford,Wolves,Visitante menos de 3.5 córners,0.194,5.15
+E1,2026-12-29,19:45,Watford,Wolves,Visitante más de 4.5 córners,0.676,1.48
+E1,2026-12-29,19:45,Watford,Wolves,Visitante menos de 4.5 córners,0.324,3.09
+E1,2026-12-29,19:45,Watford,Wolves,Visitante más de 5.5 córners,0.534,1.87
+E1,2026-12-29,19:45,Watford,Wolves,Visitante menos de 5.5 córners,0.466,2.15
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local -2.5,0.122,8.2
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante +2.5,0.878,1.14
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local -1.5,0.185,5.41
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante +1.5,0.815,1.23
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local -0.5,0.262,3.82
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante +0.5,0.738,1.36
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local +0.5,0.35,2.86
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante -0.5,0.65,1.54
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local +1.5,0.446,2.24
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante -1.5,0.554,1.81
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners local +2.5,0.544,1.84
+E1,2026-12-29,19:45,Watford,Wolves,Hándicap córners visitante -2.5,0.456,2.19
+E1,2026-12-29,19:45,West Brom,Preston,Más de 7.5 córners en total,0.825,1.21
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 7.5 córners en total,0.175,5.71
+E1,2026-12-29,19:45,West Brom,Preston,Más de 8.5 córners en total,0.731,1.37
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 8.5 córners en total,0.269,3.72
+E1,2026-12-29,19:45,West Brom,Preston,Más de 9.5 córners en total,0.622,1.61
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 9.5 córners en total,0.378,2.65
+E1,2026-12-29,19:45,West Brom,Preston,Más de 10.5 córners en total,0.507,1.97
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 10.5 córners en total,0.493,2.03
+E1,2026-12-29,19:45,West Brom,Preston,Más de 11.5 córners en total,0.395,2.53
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 11.5 córners en total,0.605,1.65
+E1,2026-12-29,19:45,West Brom,Preston,Más de 12.5 córners en total,0.294,3.4
+E1,2026-12-29,19:45,West Brom,Preston,Menos de 12.5 córners en total,0.706,1.42
+E1,2026-12-29,19:45,West Brom,Preston,Local más de 3.5 córners,0.898,1.11
+E1,2026-12-29,19:45,West Brom,Preston,Local menos de 3.5 córners,0.102,9.8
+E1,2026-12-29,19:45,West Brom,Preston,Local más de 4.5 córners,0.807,1.24
+E1,2026-12-29,19:45,West Brom,Preston,Local menos de 4.5 córners,0.193,5.18
+E1,2026-12-29,19:45,West Brom,Preston,Local más de 5.5 córners,0.692,1.45
+E1,2026-12-29,19:45,West Brom,Preston,Local menos de 5.5 córners,0.308,3.25
+E1,2026-12-29,19:45,West Brom,Preston,Local más de 6.5 córners,0.565,1.77
+E1,2026-12-29,19:45,West Brom,Preston,Local menos de 6.5 córners,0.435,2.3
+E1,2026-12-29,19:45,West Brom,Preston,Visitante más de 2.5 córners,0.626,1.6
+E1,2026-12-29,19:45,West Brom,Preston,Visitante menos de 2.5 córners,0.374,2.67
+E1,2026-12-29,19:45,West Brom,Preston,Visitante más de 3.5 córners,0.438,2.28
+E1,2026-12-29,19:45,West Brom,Preston,Visitante menos de 3.5 córners,0.562,1.78
+E1,2026-12-29,19:45,West Brom,Preston,Visitante más de 4.5 córners,0.277,3.61
+E1,2026-12-29,19:45,West Brom,Preston,Visitante menos de 4.5 córners,0.723,1.38
+E1,2026-12-29,19:45,West Brom,Preston,Visitante más de 5.5 córners,0.159,6.29
+E1,2026-12-29,19:45,West Brom,Preston,Visitante menos de 5.5 córners,0.841,1.19
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local -2.5,0.625,1.6
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante +2.5,0.375,2.67
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local -1.5,0.714,1.4
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante +1.5,0.286,3.5
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local -0.5,0.793,1.26
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante +0.5,0.207,4.83
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local +0.5,0.859,1.16
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante -0.5,0.141,7.09
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local +1.5,0.911,1.1
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante -1.5,0.089,11.24
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners local +2.5,0.947,1.06
+E1,2026-12-29,19:45,West Brom,Preston,Hándicap córners visitante -2.5,0.053,18.87
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 7.5 córners en total,0.808,1.24
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 7.5 córners en total,0.192,5.21
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 8.5 córners en total,0.709,1.41
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 8.5 córners en total,0.291,3.44
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 9.5 córners en total,0.597,1.68
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 9.5 córners en total,0.403,2.48
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 10.5 córners en total,0.481,2.08
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 10.5 córners en total,0.519,1.93
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 11.5 córners en total,0.37,2.7
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 11.5 córners en total,0.63,1.59
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Más de 12.5 córners en total,0.272,3.68
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Menos de 12.5 córners en total,0.728,1.37
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local más de 3.5 córners,0.54,1.85
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local menos de 3.5 córners,0.46,2.17
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local más de 4.5 córners,0.375,2.67
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local menos de 4.5 córners,0.625,1.6
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local más de 5.5 córners,0.239,4.18
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local menos de 5.5 córners,0.761,1.31
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local más de 6.5 córners,0.139,7.19
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Local menos de 6.5 córners,0.861,1.16
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante más de 2.5 córners,0.93,1.08
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante menos de 2.5 córners,0.07,14.29
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante más de 3.5 córners,0.846,1.18
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante menos de 3.5 córners,0.154,6.49
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante más de 4.5 córners,0.731,1.37
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante menos de 4.5 córners,0.269,3.72
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante más de 5.5 córners,0.597,1.68
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Visitante menos de 5.5 córners,0.403,2.48
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local -2.5,0.106,9.43
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante +2.5,0.894,1.12
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local -1.5,0.162,6.17
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante +1.5,0.838,1.19
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local -0.5,0.233,4.29
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante +0.5,0.767,1.3
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local +0.5,0.315,3.17
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante -0.5,0.685,1.46
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local +1.5,0.407,2.46
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante -1.5,0.593,1.69
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners local +2.5,0.502,1.99
+E2,2026-12-29,19:45,AFC Wimbledon,Luton,Hándicap córners visitante -2.5,0.498,2.01
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 7.5 córners en total,0.819,1.22
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 7.5 córners en total,0.181,5.52
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 8.5 córners en total,0.723,1.38
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 8.5 córners en total,0.277,3.61
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 9.5 córners en total,0.613,1.63
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 9.5 córners en total,0.387,2.58
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 10.5 córners en total,0.498,2.01
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 10.5 córners en total,0.502,1.99
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 11.5 córners en total,0.387,2.58
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 11.5 córners en total,0.613,1.63
+E2,2026-12-29,19:45,Barnsley,Burton,Más de 12.5 córners en total,0.286,3.5
+E2,2026-12-29,19:45,Barnsley,Burton,Menos de 12.5 córners en total,0.714,1.4
+E2,2026-12-29,19:45,Barnsley,Burton,Local más de 3.5 córners,0.834,1.2
+E2,2026-12-29,19:45,Barnsley,Burton,Local menos de 3.5 córners,0.166,6.02
+E2,2026-12-29,19:45,Barnsley,Burton,Local más de 4.5 córners,0.714,1.4
+E2,2026-12-29,19:45,Barnsley,Burton,Local menos de 4.5 córners,0.286,3.5
+E2,2026-12-29,19:45,Barnsley,Burton,Local más de 5.5 córners,0.578,1.73
+E2,2026-12-29,19:45,Barnsley,Burton,Local menos de 5.5 córners,0.422,2.37
+E2,2026-12-29,19:45,Barnsley,Burton,Local más de 6.5 córners,0.442,2.26
+E2,2026-12-29,19:45,Barnsley,Burton,Local menos de 6.5 córners,0.558,1.79
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante más de 2.5 córners,0.755,1.32
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante menos de 2.5 córners,0.245,4.08
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante más de 3.5 córners,0.588,1.7
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante menos de 3.5 córners,0.412,2.43
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante más de 4.5 córners,0.423,2.36
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante menos de 4.5 córners,0.577,1.73
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante más de 5.5 córners,0.28,3.57
+E2,2026-12-29,19:45,Barnsley,Burton,Visitante menos de 5.5 córners,0.72,1.39
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local -2.5,0.456,2.19
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante +2.5,0.544,1.84
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local -1.5,0.55,1.82
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante +1.5,0.45,2.22
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local -0.5,0.643,1.56
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante +0.5,0.357,2.8
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local +0.5,0.729,1.37
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante -0.5,0.271,3.69
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local +1.5,0.806,1.24
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante -1.5,0.194,5.15
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners local +2.5,0.868,1.15
+E2,2026-12-29,19:45,Barnsley,Burton,Hándicap córners visitante -2.5,0.132,7.58
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 7.5 córners en total,0.817,1.22
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 7.5 córners en total,0.183,5.46
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 8.5 córners en total,0.721,1.39
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 8.5 córners en total,0.279,3.58
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 9.5 córners en total,0.61,1.64
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 9.5 córners en total,0.39,2.56
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 10.5 córners en total,0.495,2.02
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 10.5 córners en total,0.505,1.98
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 11.5 córners en total,0.383,2.61
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 11.5 córners en total,0.617,1.62
+E2,2026-12-29,19:45,Blackpool,Bradford,Más de 12.5 córners en total,0.284,3.52
+E2,2026-12-29,19:45,Blackpool,Bradford,Menos de 12.5 córners en total,0.716,1.4
+E2,2026-12-29,19:45,Blackpool,Bradford,Local más de 3.5 córners,0.63,1.59
+E2,2026-12-29,19:45,Blackpool,Bradford,Local menos de 3.5 córners,0.37,2.7
+E2,2026-12-29,19:45,Blackpool,Bradford,Local más de 4.5 córners,0.467,2.14
+E2,2026-12-29,19:45,Blackpool,Bradford,Local menos de 4.5 córners,0.533,1.88
+E2,2026-12-29,19:45,Blackpool,Bradford,Local más de 5.5 córners,0.321,3.12
+E2,2026-12-29,19:45,Blackpool,Bradford,Local menos de 5.5 córners,0.679,1.47
+E2,2026-12-29,19:45,Blackpool,Bradford,Local más de 6.5 córners,0.204,4.9
+E2,2026-12-29,19:45,Blackpool,Bradford,Local menos de 6.5 córners,0.796,1.26
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante más de 2.5 córners,0.908,1.1
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante menos de 2.5 córners,0.092,10.87
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante más de 3.5 córners,0.808,1.24
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante menos de 3.5 córners,0.192,5.21
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante más de 4.5 córners,0.679,1.47
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante menos de 4.5 córners,0.321,3.12
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante más de 5.5 córners,0.538,1.86
+E2,2026-12-29,19:45,Blackpool,Bradford,Visitante menos de 5.5 córners,0.462,2.16
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local -2.5,0.165,6.06
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante +2.5,0.835,1.2
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local -1.5,0.235,4.26
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante +1.5,0.765,1.31
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local -0.5,0.317,3.15
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante +0.5,0.683,1.46
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local +0.5,0.407,2.46
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante -0.5,0.593,1.69
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local +1.5,0.502,1.99
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante -1.5,0.498,2.01
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners local +2.5,0.596,1.68
+E2,2026-12-29,19:45,Blackpool,Bradford,Hándicap córners visitante -2.5,0.404,2.48
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 7.5 córners en total,0.802,1.25
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 7.5 córners en total,0.198,5.05
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 8.5 córners en total,0.702,1.42
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 8.5 córners en total,0.298,3.36
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 9.5 córners en total,0.588,1.7
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 9.5 córners en total,0.412,2.43
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 10.5 córners en total,0.472,2.12
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 10.5 córners en total,0.528,1.89
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 11.5 córners en total,0.361,2.77
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 11.5 córners en total,0.639,1.56
+E2,2026-12-29,19:45,Bromley,Oxford,Más de 12.5 córners en total,0.264,3.79
+E2,2026-12-29,19:45,Bromley,Oxford,Menos de 12.5 córners en total,0.736,1.36
+E2,2026-12-29,19:45,Bromley,Oxford,Local más de 3.5 córners,0.556,1.8
+E2,2026-12-29,19:45,Bromley,Oxford,Local menos de 3.5 córners,0.444,2.25
+E2,2026-12-29,19:45,Bromley,Oxford,Local más de 4.5 córners,0.39,2.56
+E2,2026-12-29,19:45,Bromley,Oxford,Local menos de 4.5 córners,0.61,1.64
+E2,2026-12-29,19:45,Bromley,Oxford,Local más de 5.5 córners,0.252,3.97
+E2,2026-12-29,19:45,Bromley,Oxford,Local menos de 5.5 córners,0.748,1.34
+E2,2026-12-29,19:45,Bromley,Oxford,Local más de 6.5 córners,0.149,6.71
+E2,2026-12-29,19:45,Bromley,Oxford,Local menos de 6.5 córners,0.851,1.18
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante más de 2.5 córners,0.922,1.08
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante menos de 2.5 córners,0.078,12.82
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante más de 3.5 córners,0.833,1.2
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante menos de 3.5 córners,0.167,5.99
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante más de 4.5 córners,0.712,1.4
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante menos de 4.5 córners,0.288,3.47
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante más de 5.5 córners,0.575,1.74
+E2,2026-12-29,19:45,Bromley,Oxford,Visitante menos de 5.5 córners,0.425,2.35
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local -2.5,0.118,8.47
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante +2.5,0.882,1.13
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local -1.5,0.178,5.62
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante +1.5,0.822,1.22
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local -0.5,0.252,3.97
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante +0.5,0.748,1.34
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local +0.5,0.338,2.96
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante -0.5,0.662,1.51
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local +1.5,0.431,2.32
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante -1.5,0.569,1.76
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners local +2.5,0.526,1.9
+E2,2026-12-29,19:45,Bromley,Oxford,Hándicap córners visitante -2.5,0.474,2.11
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 7.5 córners en total,0.786,1.27
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 7.5 córners en total,0.214,4.67
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 8.5 córners en total,0.682,1.47
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 8.5 córners en total,0.318,3.14
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 9.5 córners en total,0.566,1.77
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 9.5 córners en total,0.434,2.3
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 10.5 córners en total,0.449,2.23
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 10.5 córners en total,0.551,1.81
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 11.5 córners en total,0.34,2.94
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 11.5 córners en total,0.66,1.52
+E2,2026-12-29,19:45,Cambridge,Doncaster,Más de 12.5 córners en total,0.245,4.08
+E2,2026-12-29,19:45,Cambridge,Doncaster,Menos de 12.5 córners en total,0.755,1.32
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local más de 3.5 córners,0.809,1.24
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local menos de 3.5 córners,0.191,5.24
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local más de 4.5 córners,0.68,1.47
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local menos de 4.5 córners,0.32,3.12
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local más de 5.5 córners,0.54,1.85
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local menos de 5.5 córners,0.46,2.17
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local más de 6.5 córners,0.404,2.48
+E2,2026-12-29,19:45,Cambridge,Doncaster,Local menos de 6.5 córners,0.596,1.68
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante más de 2.5 córners,0.738,1.36
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante menos de 2.5 córners,0.262,3.82
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante más de 3.5 córners,0.566,1.77
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante menos de 3.5 córners,0.434,2.3
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante más de 4.5 córners,0.4,2.5
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante menos de 4.5 córners,0.6,1.67
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante más de 5.5 córners,0.26,3.85
+E2,2026-12-29,19:45,Cambridge,Doncaster,Visitante menos de 5.5 córners,0.74,1.35
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local -2.5,0.44,2.27
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante +2.5,0.56,1.79
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local -1.5,0.537,1.86
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante +1.5,0.463,2.16
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local -0.5,0.632,1.58
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante +0.5,0.368,2.72
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local +0.5,0.721,1.39
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante -0.5,0.279,3.58
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local +1.5,0.8,1.25
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante -1.5,0.2,5.0
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners local +2.5,0.865,1.16
+E2,2026-12-29,19:45,Cambridge,Doncaster,Hándicap córners visitante -2.5,0.135,7.41
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 7.5 córners en total,0.785,1.27
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 7.5 córners en total,0.215,4.65
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 8.5 córners en total,0.681,1.47
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 8.5 córners en total,0.319,3.13
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 9.5 córners en total,0.565,1.77
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 9.5 córners en total,0.435,2.3
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 10.5 córners en total,0.448,2.23
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 10.5 córners en total,0.552,1.81
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 11.5 córners en total,0.339,2.95
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 11.5 córners en total,0.661,1.51
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Más de 12.5 córners en total,0.244,4.1
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Menos de 12.5 córners en total,0.756,1.32
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local más de 3.5 córners,0.584,1.71
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local menos de 3.5 córners,0.416,2.4
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local más de 4.5 córners,0.419,2.39
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local menos de 4.5 córners,0.581,1.72
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local más de 5.5 córners,0.277,3.61
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local menos de 5.5 córners,0.723,1.38
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local más de 6.5 córners,0.168,5.95
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Local menos de 6.5 córners,0.832,1.2
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante más de 2.5 córners,0.903,1.11
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante menos de 2.5 córners,0.097,10.31
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante más de 3.5 córners,0.799,1.25
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante menos de 3.5 córners,0.201,4.98
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante más de 4.5 córners,0.667,1.5
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante menos de 4.5 córners,0.333,3.0
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante más de 5.5 córners,0.524,1.91
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Visitante menos de 5.5 córners,0.476,2.1
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local -2.5,0.147,6.8
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante +2.5,0.853,1.17
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local -1.5,0.215,4.65
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante +1.5,0.785,1.27
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local -0.5,0.296,3.38
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante +0.5,0.704,1.42
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local +0.5,0.387,2.58
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante -0.5,0.613,1.63
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local +1.5,0.483,2.07
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante -1.5,0.517,1.93
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners local +2.5,0.579,1.73
+E2,2026-12-29,19:45,Leyton Orient,Leicester,Hándicap córners visitante -2.5,0.421,2.38
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 7.5 córners en total,0.788,1.27
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 7.5 córners en total,0.212,4.72
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 8.5 córners en total,0.684,1.46
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 8.5 córners en total,0.316,3.16
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 9.5 córners en total,0.568,1.76
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 9.5 córners en total,0.432,2.31
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 10.5 córners en total,0.451,2.22
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 10.5 córners en total,0.549,1.82
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 11.5 córners en total,0.342,2.92
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 11.5 córners en total,0.658,1.52
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Más de 12.5 córners en total,0.247,4.05
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Menos de 12.5 córners en total,0.753,1.33
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local más de 3.5 córners,0.714,1.4
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local menos de 3.5 córners,0.286,3.5
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local más de 4.5 córners,0.562,1.78
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local menos de 4.5 córners,0.438,2.28
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local más de 5.5 córners,0.414,2.42
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local menos de 5.5 córners,0.586,1.71
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local más de 6.5 córners,0.284,3.52
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Local menos de 6.5 córners,0.716,1.4
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante más de 2.5 córners,0.837,1.19
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante menos de 2.5 córners,0.163,6.13
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante más de 3.5 córners,0.699,1.43
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante menos de 3.5 córners,0.301,3.32
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante más de 4.5 córners,0.544,1.84
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante menos de 4.5 córners,0.456,2.19
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante más de 5.5 córners,0.395,2.53
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Visitante menos de 5.5 córners,0.605,1.65
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local -2.5,0.28,3.57
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante +2.5,0.72,1.39
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local -1.5,0.368,2.72
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante +1.5,0.632,1.58
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local -0.5,0.463,2.16
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante +0.5,0.537,1.86
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local +0.5,0.559,1.79
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante -0.5,0.441,2.27
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local +1.5,0.653,1.53
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante -1.5,0.347,2.88
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners local +2.5,0.739,1.35
+E2,2026-12-29,19:45,Plymouth,Milton Keynes Dons,Hándicap córners visitante -2.5,0.261,3.83
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 7.5 córners en total,0.787,1.27
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 7.5 córners en total,0.213,4.69
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 8.5 córners en total,0.683,1.46
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 8.5 córners en total,0.317,3.15
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 9.5 córners en total,0.568,1.76
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 9.5 córners en total,0.432,2.31
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 10.5 córners en total,0.451,2.22
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 10.5 córners en total,0.549,1.82
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 11.5 córners en total,0.341,2.93
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 11.5 córners en total,0.659,1.52
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Más de 12.5 córners en total,0.246,4.07
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Menos de 12.5 córners en total,0.754,1.33
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local más de 3.5 córners,0.731,1.37
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local menos de 3.5 córners,0.269,3.72
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local más de 4.5 córners,0.582,1.72
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local menos de 4.5 córners,0.418,2.39
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local más de 5.5 córners,0.434,2.3
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local menos de 5.5 córners,0.566,1.77
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local más de 6.5 córners,0.303,3.3
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Local menos de 6.5 córners,0.697,1.43
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante más de 2.5 córners,0.824,1.21
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante menos de 2.5 córners,0.176,5.68
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante más de 3.5 córners,0.679,1.47
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante menos de 3.5 córners,0.321,3.12
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante más de 4.5 córners,0.521,1.92
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante menos de 4.5 córners,0.479,2.09
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante más de 5.5 córners,0.372,2.69
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Visitante menos de 5.5 córners,0.628,1.59
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local -2.5,0.304,3.29
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante +2.5,0.696,1.44
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local -1.5,0.395,2.53
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante +1.5,0.605,1.65
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local -0.5,0.49,2.04
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante +0.5,0.51,1.96
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local +0.5,0.586,1.71
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante -0.5,0.414,2.42
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local +1.5,0.678,1.47
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante -1.5,0.322,3.11
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners local +2.5,0.762,1.31
+E2,2026-12-29,19:45,Sheffield Weds,Mansfield,Hándicap córners visitante -2.5,0.238,4.2
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 7.5 córners en total,0.719,1.39
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 7.5 córners en total,0.281,3.56
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 8.5 córners en total,0.601,1.66
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 8.5 córners en total,0.399,2.51
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 9.5 córners en total,0.479,2.09
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 9.5 córners en total,0.521,1.92
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 10.5 córners en total,0.363,2.75
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 10.5 córners en total,0.637,1.57
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 11.5 córners en total,0.261,3.83
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 11.5 córners en total,0.739,1.35
+E2,2026-12-29,19:45,Stockport,Huddersfield,Más de 12.5 córners en total,0.178,5.62
+E2,2026-12-29,19:45,Stockport,Huddersfield,Menos de 12.5 córners en total,0.822,1.22
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local más de 3.5 córners,0.739,1.35
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local menos de 3.5 córners,0.261,3.83
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local más de 4.5 córners,0.592,1.69
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local menos de 4.5 córners,0.408,2.45
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local más de 5.5 córners,0.444,2.25
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local menos de 5.5 córners,0.556,1.8
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local más de 6.5 córners,0.312,3.21
+E2,2026-12-29,19:45,Stockport,Huddersfield,Local menos de 6.5 córners,0.688,1.45
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante más de 2.5 córners,0.73,1.37
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante menos de 2.5 córners,0.27,3.7
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante más de 3.5 córners,0.557,1.8
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante menos de 3.5 córners,0.443,2.26
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante más de 4.5 córners,0.391,2.56
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante menos de 4.5 córners,0.609,1.64
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante más de 5.5 córners,0.252,3.97
+E2,2026-12-29,19:45,Stockport,Huddersfield,Visitante menos de 5.5 córners,0.748,1.34
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local -2.5,0.378,2.65
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante +2.5,0.622,1.61
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local -1.5,0.476,2.1
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante +1.5,0.524,1.91
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local -0.5,0.577,1.73
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante +0.5,0.423,2.36
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local +0.5,0.673,1.49
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante -0.5,0.327,3.06
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local +1.5,0.761,1.31
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante -1.5,0.239,4.18
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners local +2.5,0.835,1.2
+E2,2026-12-29,19:45,Stockport,Huddersfield,Hándicap córners visitante -2.5,0.165,6.06
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 7.5 córners en total,0.72,1.39
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 7.5 córners en total,0.28,3.57
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 8.5 córners en total,0.602,1.66
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 8.5 córners en total,0.398,2.51
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 9.5 córners en total,0.48,2.08
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 9.5 córners en total,0.52,1.92
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 10.5 córners en total,0.364,2.75
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 10.5 córners en total,0.636,1.57
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 11.5 córners en total,0.262,3.82
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 11.5 córners en total,0.738,1.36
+E2,2026-12-29,19:45,Wigan,Notts County,Más de 12.5 córners en total,0.179,5.59
+E2,2026-12-29,19:45,Wigan,Notts County,Menos de 12.5 córners en total,0.821,1.22
+E2,2026-12-29,19:45,Wigan,Notts County,Local más de 3.5 córners,0.65,1.54
+E2,2026-12-29,19:45,Wigan,Notts County,Local menos de 3.5 córners,0.35,2.86
+E2,2026-12-29,19:45,Wigan,Notts County,Local más de 4.5 córners,0.49,2.04
+E2,2026-12-29,19:45,Wigan,Notts County,Local menos de 4.5 córners,0.51,1.96
+E2,2026-12-29,19:45,Wigan,Notts County,Local más de 5.5 córners,0.343,2.92
+E2,2026-12-29,19:45,Wigan,Notts County,Local menos de 5.5 córners,0.657,1.52
+E2,2026-12-29,19:45,Wigan,Notts County,Local más de 6.5 córners,0.222,4.5
+E2,2026-12-29,19:45,Wigan,Notts County,Local menos de 6.5 córners,0.778,1.29
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante más de 2.5 córners,0.812,1.23
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante menos de 2.5 córners,0.188,5.32
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante más de 3.5 córners,0.663,1.51
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante menos de 3.5 córners,0.337,2.97
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante más de 4.5 córners,0.503,1.99
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante menos de 4.5 córners,0.497,2.01
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante más de 5.5 córners,0.355,2.82
+E2,2026-12-29,19:45,Wigan,Notts County,Visitante menos de 5.5 córners,0.645,1.55
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local -2.5,0.255,3.92
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante +2.5,0.745,1.34
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local -1.5,0.343,2.92
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante +1.5,0.657,1.52
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local -0.5,0.44,2.27
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante +0.5,0.56,1.79
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local +0.5,0.541,1.85
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante -0.5,0.459,2.18
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local +1.5,0.639,1.56
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante -1.5,0.361,2.77
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners local +2.5,0.729,1.37
+E2,2026-12-29,19:45,Wigan,Notts County,Hándicap córners visitante -2.5,0.271,3.69
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 7.5 córners en total,0.761,1.31
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 7.5 córners en total,0.239,4.18
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 8.5 córners en total,0.651,1.54
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 8.5 córners en total,0.349,2.87
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 9.5 córners en total,0.532,1.88
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 9.5 córners en total,0.468,2.14
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 10.5 córners en total,0.415,2.41
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 10.5 córners en total,0.585,1.71
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 11.5 córners en total,0.308,3.25
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 11.5 córners en total,0.692,1.45
+E2,2026-12-29,19:45,Wycombe,Stevenage,Más de 12.5 córners en total,0.217,4.61
+E2,2026-12-29,19:45,Wycombe,Stevenage,Menos de 12.5 córners en total,0.783,1.28
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local más de 3.5 córners,0.785,1.27
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local menos de 3.5 córners,0.215,4.65
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local más de 4.5 córners,0.65,1.54
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local menos de 4.5 córners,0.35,2.86
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local más de 5.5 córners,0.506,1.98
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local menos de 5.5 córners,0.494,2.02
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local más de 6.5 córners,0.371,2.7
+E2,2026-12-29,19:45,Wycombe,Stevenage,Local menos de 6.5 córners,0.629,1.59
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante más de 2.5 córners,0.731,1.37
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante menos de 2.5 córners,0.269,3.72
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante más de 3.5 córners,0.559,1.79
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante menos de 3.5 córners,0.441,2.27
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante más de 4.5 córners,0.393,2.54
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante menos de 4.5 córners,0.607,1.65
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante más de 5.5 córners,0.253,3.95
+E2,2026-12-29,19:45,Wycombe,Stevenage,Visitante menos de 5.5 córners,0.747,1.34
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local -2.5,0.421,2.38
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante +2.5,0.579,1.73
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local -1.5,0.518,1.93
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante +1.5,0.482,2.07
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local -0.5,0.615,1.63
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante +0.5,0.385,2.6
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local +0.5,0.707,1.41
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante -0.5,0.293,3.41
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local +1.5,0.789,1.27
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante -1.5,0.211,4.74
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners local +2.5,0.857,1.17
+E2,2026-12-29,19:45,Wycombe,Stevenage,Hándicap córners visitante -2.5,0.143,6.99
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 7.5 córners en total,0.841,1.19
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 7.5 córners en total,0.159,6.29
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 8.5 córners en total,0.752,1.33
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 8.5 córners en total,0.248,4.03
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 9.5 córners en total,0.647,1.55
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 9.5 córners en total,0.353,2.83
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 10.5 córners en total,0.535,1.87
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 10.5 córners en total,0.465,2.15
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 11.5 córners en total,0.423,2.36
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 11.5 córners en total,0.577,1.73
+E1,2026-12-29,20:00,Birmingham,Cardiff,Más de 12.5 córners en total,0.319,3.13
+E1,2026-12-29,20:00,Birmingham,Cardiff,Menos de 12.5 córners en total,0.681,1.47
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local más de 3.5 córners,0.815,1.23
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local menos de 3.5 córners,0.185,5.41
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local más de 4.5 córners,0.689,1.45
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local menos de 4.5 córners,0.311,3.22
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local más de 5.5 córners,0.549,1.82
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local menos de 5.5 córners,0.451,2.22
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local más de 6.5 córners,0.413,2.42
+E1,2026-12-29,20:00,Birmingham,Cardiff,Local menos de 6.5 córners,0.587,1.7
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante más de 2.5 córners,0.815,1.23
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante menos de 2.5 córners,0.185,5.41
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante más de 3.5 córners,0.668,1.5
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante menos de 3.5 córners,0.332,3.01
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante más de 4.5 córners,0.508,1.97
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante menos de 4.5 córners,0.492,2.03
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante más de 5.5 córners,0.36,2.78
+E1,2026-12-29,20:00,Birmingham,Cardiff,Visitante menos de 5.5 córners,0.64,1.56
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local -2.5,0.388,2.58
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante +2.5,0.612,1.63
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local -1.5,0.48,2.08
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante +1.5,0.52,1.92
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local -0.5,0.573,1.75
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante +0.5,0.427,2.34
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local +0.5,0.663,1.51
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante -0.5,0.337,2.97
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local +1.5,0.746,1.34
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante -1.5,0.254,3.94
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners local +2.5,0.818,1.22
+E1,2026-12-29,20:00,Birmingham,Cardiff,Hándicap córners visitante -2.5,0.182,5.49
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 7.5 córners en total,0.766,1.31
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 7.5 córners en total,0.234,4.27
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 8.5 córners en total,0.657,1.52
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 8.5 córners en total,0.343,2.92
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 9.5 córners en total,0.539,1.86
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 9.5 córners en total,0.461,2.17
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 10.5 córners en total,0.422,2.37
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 10.5 córners en total,0.578,1.73
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 11.5 córners en total,0.314,3.18
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 11.5 córners en total,0.686,1.46
+E2,2026-12-29,20:00,Reading,Peterboro,Más de 12.5 córners en total,0.223,4.48
+E2,2026-12-29,20:00,Reading,Peterboro,Menos de 12.5 córners en total,0.777,1.29
+E2,2026-12-29,20:00,Reading,Peterboro,Local más de 3.5 córners,0.822,1.22
+E2,2026-12-29,20:00,Reading,Peterboro,Local menos de 3.5 córners,0.178,5.62
+E2,2026-12-29,20:00,Reading,Peterboro,Local más de 4.5 córners,0.698,1.43
+E2,2026-12-29,20:00,Reading,Peterboro,Local menos de 4.5 córners,0.302,3.31
+E2,2026-12-29,20:00,Reading,Peterboro,Local más de 5.5 córners,0.56,1.79
+E2,2026-12-29,20:00,Reading,Peterboro,Local menos de 5.5 córners,0.44,2.27
+E2,2026-12-29,20:00,Reading,Peterboro,Local más de 6.5 córners,0.424,2.36
+E2,2026-12-29,20:00,Reading,Peterboro,Local menos de 6.5 córners,0.576,1.74
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante más de 2.5 córners,0.683,1.46
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante menos de 2.5 córners,0.317,3.15
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante más de 3.5 córners,0.502,1.99
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante menos de 3.5 córners,0.498,2.01
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante más de 4.5 córners,0.336,2.98
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante menos de 4.5 córners,0.664,1.51
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante más de 5.5 córners,0.206,4.85
+E2,2026-12-29,20:00,Reading,Peterboro,Visitante menos de 5.5 córners,0.794,1.26
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local -2.5,0.491,2.04
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante +2.5,0.509,1.96
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local -1.5,0.588,1.7
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante +1.5,0.412,2.43
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local -0.5,0.682,1.47
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante +0.5,0.318,3.14
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local +0.5,0.768,1.3
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante -0.5,0.232,4.31
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local +1.5,0.84,1.19
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante -1.5,0.16,6.25
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners local +2.5,0.897,1.11
+E2,2026-12-29,20:00,Reading,Peterboro,Hándicap córners visitante -2.5,0.103,9.71
+E0,2026-12-29,20:15,Everton,Man City,Más de 7.5 córners en total,0.792,1.26
+E0,2026-12-29,20:15,Everton,Man City,Menos de 7.5 córners en total,0.208,4.81
+E0,2026-12-29,20:15,Everton,Man City,Más de 8.5 córners en total,0.689,1.45
+E0,2026-12-29,20:15,Everton,Man City,Menos de 8.5 córners en total,0.311,3.22
+E0,2026-12-29,20:15,Everton,Man City,Más de 9.5 córners en total,0.574,1.74
+E0,2026-12-29,20:15,Everton,Man City,Menos de 9.5 córners en total,0.426,2.35
+E0,2026-12-29,20:15,Everton,Man City,Más de 10.5 córners en total,0.457,2.19
+E0,2026-12-29,20:15,Everton,Man City,Menos de 10.5 córners en total,0.543,1.84
+E0,2026-12-29,20:15,Everton,Man City,Más de 11.5 córners en total,0.347,2.88
+E0,2026-12-29,20:15,Everton,Man City,Menos de 11.5 córners en total,0.653,1.53
+E0,2026-12-29,20:15,Everton,Man City,Más de 12.5 córners en total,0.251,3.98
+E0,2026-12-29,20:15,Everton,Man City,Menos de 12.5 córners en total,0.749,1.34
+E0,2026-12-29,20:15,Everton,Man City,Local más de 3.5 córners,0.586,1.71
+E0,2026-12-29,20:15,Everton,Man City,Local menos de 3.5 córners,0.414,2.42
+E0,2026-12-29,20:15,Everton,Man City,Local más de 4.5 córners,0.421,2.38
+E0,2026-12-29,20:15,Everton,Man City,Local menos de 4.5 córners,0.579,1.73
+E0,2026-12-29,20:15,Everton,Man City,Local más de 5.5 córners,0.279,3.58
+E0,2026-12-29,20:15,Everton,Man City,Local menos de 5.5 córners,0.721,1.39
+E0,2026-12-29,20:15,Everton,Man City,Local más de 6.5 córners,0.17,5.88
+E0,2026-12-29,20:15,Everton,Man City,Local menos de 6.5 córners,0.83,1.2
+E0,2026-12-29,20:15,Everton,Man City,Visitante más de 2.5 córners,0.906,1.1
+E0,2026-12-29,20:15,Everton,Man City,Visitante menos de 2.5 córners,0.094,10.64
+E0,2026-12-29,20:15,Everton,Man City,Visitante más de 3.5 córners,0.805,1.24
+E0,2026-12-29,20:15,Everton,Man City,Visitante menos de 3.5 córners,0.195,5.13
+E0,2026-12-29,20:15,Everton,Man City,Visitante más de 4.5 córners,0.674,1.48
+E0,2026-12-29,20:15,Everton,Man City,Visitante menos de 4.5 córners,0.326,3.07
+E0,2026-12-29,20:15,Everton,Man City,Visitante más de 5.5 córners,0.533,1.88
+E0,2026-12-29,20:15,Everton,Man City,Visitante menos de 5.5 córners,0.467,2.14
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local -2.5,0.146,6.85
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante +2.5,0.854,1.17
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local -1.5,0.213,4.69
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante +1.5,0.787,1.27
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local -0.5,0.293,3.41
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante +0.5,0.707,1.41
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local +0.5,0.383,2.61
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante -0.5,0.617,1.62
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local +1.5,0.478,2.09
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante -1.5,0.522,1.92
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners local +2.5,0.574,1.74
+E0,2026-12-29,20:15,Everton,Man City,Hándicap córners visitante -2.5,0.426,2.35
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 7.5 córners en total,0.834,1.2
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 7.5 córners en total,0.166,6.02
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 8.5 córners en total,0.742,1.35
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 8.5 córners en total,0.258,3.88
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 9.5 córners en total,0.636,1.57
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 9.5 córners en total,0.364,2.75
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 10.5 córners en total,0.522,1.92
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 10.5 córners en total,0.478,2.09
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 11.5 córners en total,0.41,2.44
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 11.5 córners en total,0.59,1.69
+E1,2026-12-29,20:15,Southampton,West Ham,Más de 12.5 córners en total,0.308,3.25
+E1,2026-12-29,20:15,Southampton,West Ham,Menos de 12.5 córners en total,0.692,1.45
+E1,2026-12-29,20:15,Southampton,West Ham,Local más de 3.5 córners,0.734,1.36
+E1,2026-12-29,20:15,Southampton,West Ham,Local menos de 3.5 córners,0.266,3.76
+E1,2026-12-29,20:15,Southampton,West Ham,Local más de 4.5 córners,0.586,1.71
+E1,2026-12-29,20:15,Southampton,West Ham,Local menos de 4.5 córners,0.414,2.42
+E1,2026-12-29,20:15,Southampton,West Ham,Local más de 5.5 córners,0.438,2.28
+E1,2026-12-29,20:15,Southampton,West Ham,Local menos de 5.5 córners,0.562,1.78
+E1,2026-12-29,20:15,Southampton,West Ham,Local más de 6.5 córners,0.306,3.27
+E1,2026-12-29,20:15,Southampton,West Ham,Local menos de 6.5 córners,0.694,1.44
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante más de 2.5 córners,0.873,1.15
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante menos de 2.5 córners,0.127,7.87
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante más de 3.5 córners,0.752,1.33
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante menos de 3.5 córners,0.248,4.03
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante más de 4.5 córners,0.607,1.65
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante menos de 4.5 córners,0.393,2.54
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante más de 5.5 córners,0.46,2.17
+E1,2026-12-29,20:15,Southampton,West Ham,Visitante menos de 5.5 córners,0.54,1.85
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local -2.5,0.264,3.79
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante +2.5,0.736,1.36
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local -1.5,0.348,2.87
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante +1.5,0.652,1.53
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local -0.5,0.439,2.28
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante +0.5,0.561,1.78
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local +0.5,0.532,1.88
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante -0.5,0.468,2.14
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local +1.5,0.624,1.6
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante -1.5,0.376,2.66
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners local +2.5,0.71,1.41
+E1,2026-12-29,20:15,Southampton,West Ham,Hándicap córners visitante -2.5,0.29,3.45
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 7.5 córners en total,0.739,1.35
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 7.5 córners en total,0.261,3.83
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 8.5 córners en total,0.625,1.6
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 8.5 córners en total,0.375,2.67
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 9.5 córners en total,0.504,1.98
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 9.5 córners en total,0.496,2.02
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 10.5 córners en total,0.387,2.58
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 10.5 córners en total,0.613,1.63
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 11.5 córners en total,0.283,3.53
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 11.5 córners en total,0.717,1.39
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Más de 12.5 córners en total,0.196,5.1
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Menos de 12.5 córners en total,0.804,1.24
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local más de 3.5 córners,0.81,1.23
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local menos de 3.5 córners,0.19,5.26
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local más de 4.5 córners,0.682,1.47
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local menos de 4.5 córners,0.318,3.14
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local más de 5.5 córners,0.542,1.85
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local menos de 5.5 córners,0.458,2.18
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local más de 6.5 córners,0.406,2.46
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Local menos de 6.5 córners,0.594,1.68
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante más de 2.5 córners,0.659,1.52
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante menos de 2.5 córners,0.341,2.93
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante más de 3.5 córners,0.474,2.11
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante menos de 3.5 córners,0.526,1.9
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante más de 4.5 córners,0.31,3.23
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante menos de 4.5 córners,0.69,1.45
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante más de 5.5 córners,0.185,5.41
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Visitante menos de 5.5 córners,0.815,1.23
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local -2.5,0.492,2.03
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante +2.5,0.508,1.97
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local -1.5,0.591,1.69
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante +1.5,0.409,2.44
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local -0.5,0.687,1.46
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante +0.5,0.313,3.19
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local +0.5,0.773,1.29
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante -0.5,0.227,4.41
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local +1.5,0.845,1.18
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante -1.5,0.155,6.45
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners local +2.5,0.902,1.11
+P1,2026-12-29,20:45,Benfica,Sp Lisbon,Hándicap córners visitante -2.5,0.098,10.2
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 7.5 córners en total,0.753,1.33
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 7.5 córners en total,0.247,4.05
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 8.5 córners en total,0.642,1.56
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 8.5 córners en total,0.358,2.79
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 9.5 córners en total,0.522,1.92
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 9.5 córners en total,0.478,2.09
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 10.5 córners en total,0.405,2.47
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 10.5 córners en total,0.595,1.68
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 11.5 córners en total,0.299,3.34
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 11.5 córners en total,0.701,1.43
+E0,2026-12-30,19:30,Coventry,Brentford,Más de 12.5 córners en total,0.21,4.76
+E0,2026-12-30,19:30,Coventry,Brentford,Menos de 12.5 córners en total,0.79,1.27
+E0,2026-12-30,19:30,Coventry,Brentford,Local más de 3.5 córners,0.607,1.65
+E0,2026-12-30,19:30,Coventry,Brentford,Local menos de 3.5 córners,0.393,2.54
+E0,2026-12-30,19:30,Coventry,Brentford,Local más de 4.5 córners,0.443,2.26
+E0,2026-12-30,19:30,Coventry,Brentford,Local menos de 4.5 córners,0.557,1.8
+E0,2026-12-30,19:30,Coventry,Brentford,Local más de 5.5 córners,0.299,3.34
+E0,2026-12-30,19:30,Coventry,Brentford,Local menos de 5.5 córners,0.701,1.43
+E0,2026-12-30,19:30,Coventry,Brentford,Local más de 6.5 córners,0.186,5.38
+E0,2026-12-30,19:30,Coventry,Brentford,Local menos de 6.5 córners,0.814,1.23
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante más de 2.5 córners,0.868,1.15
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante menos de 2.5 córners,0.132,7.58
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante más de 3.5 córners,0.745,1.34
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante menos de 3.5 córners,0.255,3.92
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante más de 4.5 córners,0.598,1.67
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante menos de 4.5 córners,0.402,2.49
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante más de 5.5 córners,0.45,2.22
+E0,2026-12-30,19:30,Coventry,Brentford,Visitante menos de 5.5 córners,0.55,1.82
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local -2.5,0.187,5.35
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante +2.5,0.813,1.23
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local -1.5,0.264,3.79
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante +1.5,0.736,1.36
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local -0.5,0.353,2.83
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante +0.5,0.647,1.55
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local +0.5,0.449,2.23
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante -0.5,0.551,1.81
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local +1.5,0.547,1.83
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante -1.5,0.453,2.21
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners local +2.5,0.643,1.56
+E0,2026-12-30,19:30,Coventry,Brentford,Hándicap córners visitante -2.5,0.357,2.8
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 7.5 córners en total,0.765,1.31
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 7.5 córners en total,0.235,4.26
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 8.5 córners en total,0.656,1.52
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 8.5 córners en total,0.344,2.91
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 9.5 córners en total,0.538,1.86
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 9.5 córners en total,0.462,2.16
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 10.5 córners en total,0.421,2.38
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 10.5 córners en total,0.579,1.73
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 11.5 córners en total,0.313,3.19
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 11.5 córners en total,0.687,1.46
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Más de 12.5 córners en total,0.222,4.5
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Menos de 12.5 córners en total,0.778,1.29
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local más de 3.5 córners,0.551,1.81
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local menos de 3.5 córners,0.449,2.23
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local más de 4.5 córners,0.386,2.59
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local menos de 4.5 córners,0.614,1.63
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local más de 5.5 córners,0.248,4.03
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local menos de 5.5 córners,0.752,1.33
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local más de 6.5 córners,0.146,6.85
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Local menos de 6.5 córners,0.854,1.17
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante más de 2.5 córners,0.901,1.11
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante menos de 2.5 córners,0.099,10.1
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante más de 3.5 córners,0.796,1.26
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante menos de 3.5 córners,0.204,4.9
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante más de 4.5 córners,0.663,1.51
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante menos de 4.5 córners,0.337,2.97
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante más de 5.5 córners,0.519,1.93
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Visitante menos de 5.5 córners,0.481,2.08
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local -2.5,0.135,7.41
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante +2.5,0.865,1.16
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local -1.5,0.2,5.0
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante +1.5,0.8,1.25
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local -0.5,0.28,3.57
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante +0.5,0.72,1.39
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local +0.5,0.37,2.7
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante -0.5,0.63,1.59
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local +1.5,0.467,2.14
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante -1.5,0.533,1.88
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners local +2.5,0.564,1.77
+E0,2026-12-30,19:30,Crystal Palace,Bournemouth,Hándicap córners visitante -2.5,0.436,2.29
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 7.5 córners en total,0.744,1.34
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 7.5 córners en total,0.256,3.91
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 8.5 córners en total,0.631,1.58
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 8.5 córners en total,0.369,2.71
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 9.5 córners en total,0.511,1.96
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 9.5 córners en total,0.489,2.04
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 10.5 córners en total,0.393,2.54
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 10.5 córners en total,0.607,1.65
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 11.5 córners en total,0.288,3.47
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 11.5 córners en total,0.712,1.4
+E0,2026-12-30,19:30,Fulham,Arsenal,Más de 12.5 córners en total,0.201,4.98
+E0,2026-12-30,19:30,Fulham,Arsenal,Menos de 12.5 córners en total,0.799,1.25
+E0,2026-12-30,19:30,Fulham,Arsenal,Local más de 3.5 córners,0.518,1.93
+E0,2026-12-30,19:30,Fulham,Arsenal,Local menos de 3.5 córners,0.482,2.07
+E0,2026-12-30,19:30,Fulham,Arsenal,Local más de 4.5 córners,0.353,2.83
+E0,2026-12-30,19:30,Fulham,Arsenal,Local menos de 4.5 córners,0.647,1.55
+E0,2026-12-30,19:30,Fulham,Arsenal,Local más de 5.5 córners,0.22,4.55
+E0,2026-12-30,19:30,Fulham,Arsenal,Local menos de 5.5 córners,0.78,1.28
+E0,2026-12-30,19:30,Fulham,Arsenal,Local más de 6.5 córners,0.125,8.0
+E0,2026-12-30,19:30,Fulham,Arsenal,Local menos de 6.5 córners,0.875,1.14
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante más de 2.5 córners,0.899,1.11
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante menos de 2.5 córners,0.101,9.9
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante más de 3.5 córners,0.793,1.26
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante menos de 3.5 córners,0.207,4.83
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante más de 4.5 córners,0.659,1.52
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante menos de 4.5 córners,0.341,2.93
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante más de 5.5 córners,0.515,1.94
+E0,2026-12-30,19:30,Fulham,Arsenal,Visitante menos de 5.5 córners,0.485,2.06
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local -2.5,0.122,8.2
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante +2.5,0.878,1.14
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local -1.5,0.185,5.41
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante +1.5,0.815,1.23
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local -0.5,0.263,3.8
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante +0.5,0.737,1.36
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local +0.5,0.353,2.83
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante -0.5,0.647,1.55
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local +1.5,0.45,2.22
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante -1.5,0.55,1.82
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners local +2.5,0.549,1.82
+E0,2026-12-30,19:30,Fulham,Arsenal,Hándicap córners visitante -2.5,0.451,2.22
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 7.5 córners en total,0.775,1.29
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 7.5 córners en total,0.225,4.44
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 8.5 córners en total,0.669,1.49
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 8.5 córners en total,0.331,3.02
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 9.5 córners en total,0.552,1.81
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 9.5 córners en total,0.448,2.23
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 10.5 córners en total,0.434,2.3
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 10.5 córners en total,0.566,1.77
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 11.5 córners en total,0.326,3.07
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 11.5 córners en total,0.674,1.48
+E0,2026-12-30,19:30,Man United,Sunderland,Más de 12.5 córners en total,0.233,4.29
+E0,2026-12-30,19:30,Man United,Sunderland,Menos de 12.5 córners en total,0.767,1.3
+E0,2026-12-30,19:30,Man United,Sunderland,Local más de 3.5 córners,0.857,1.17
+E0,2026-12-30,19:30,Man United,Sunderland,Local menos de 3.5 córners,0.143,6.99
+E0,2026-12-30,19:30,Man United,Sunderland,Local más de 4.5 córners,0.746,1.34
+E0,2026-12-30,19:30,Man United,Sunderland,Local menos de 4.5 córners,0.254,3.94
+E0,2026-12-30,19:30,Man United,Sunderland,Local más de 5.5 córners,0.617,1.62
+E0,2026-12-30,19:30,Man United,Sunderland,Local menos de 5.5 córners,0.383,2.61
+E0,2026-12-30,19:30,Man United,Sunderland,Local más de 6.5 córners,0.483,2.07
+E0,2026-12-30,19:30,Man United,Sunderland,Local menos de 6.5 córners,0.517,1.93
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante más de 2.5 córners,0.63,1.59
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante menos de 2.5 córners,0.37,2.7
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante más de 3.5 córners,0.442,2.26
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante menos de 3.5 córners,0.558,1.79
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante más de 4.5 córners,0.281,3.56
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante menos de 4.5 córners,0.719,1.39
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante más de 5.5 córners,0.162,6.17
+E0,2026-12-30,19:30,Man United,Sunderland,Visitante menos de 5.5 córners,0.838,1.19
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local -2.5,0.565,1.77
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante +2.5,0.435,2.3
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local -1.5,0.66,1.52
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante +1.5,0.34,2.94
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local -0.5,0.748,1.34
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante +0.5,0.252,3.97
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local +0.5,0.824,1.21
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante -0.5,0.176,5.68
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local +1.5,0.885,1.13
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante -1.5,0.115,8.7
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners local +2.5,0.93,1.08
+E0,2026-12-30,19:30,Man United,Sunderland,Hándicap córners visitante -2.5,0.07,14.29
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 7.5 córners en total,0.738,1.36
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 7.5 córners en total,0.262,3.82
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 8.5 córners en total,0.624,1.6
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 8.5 córners en total,0.376,2.66
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 9.5 córners en total,0.503,1.99
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 9.5 córners en total,0.497,2.01
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 10.5 córners en total,0.386,2.59
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 10.5 córners en total,0.614,1.63
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 11.5 córners en total,0.282,3.55
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 11.5 córners en total,0.718,1.39
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Más de 12.5 córners en total,0.195,5.13
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Menos de 12.5 córners en total,0.805,1.24
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local más de 3.5 córners,0.77,1.3
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local menos de 3.5 córners,0.23,4.35
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local más de 4.5 córners,0.63,1.59
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local menos de 4.5 córners,0.37,2.7
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local más de 5.5 córners,0.485,2.06
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local menos de 5.5 córners,0.515,1.94
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local más de 6.5 córners,0.35,2.86
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Local menos de 6.5 córners,0.65,1.54
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante más de 2.5 córners,0.719,1.39
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante menos de 2.5 córners,0.281,3.56
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante más de 3.5 córners,0.543,1.84
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante menos de 3.5 córners,0.457,2.19
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante más de 4.5 córners,0.377,2.65
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante menos de 4.5 córners,0.623,1.61
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante más de 5.5 córners,0.24,4.17
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Visitante menos de 5.5 córners,0.76,1.32
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local -2.5,0.414,2.42
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante +2.5,0.586,1.71
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local -1.5,0.513,1.95
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante +1.5,0.487,2.05
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local -0.5,0.611,1.64
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante +0.5,0.389,2.57
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local +0.5,0.705,1.42
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante -0.5,0.295,3.39
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local +1.5,0.788,1.27
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante -1.5,0.212,4.72
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners local +2.5,0.857,1.17
+E0,2026-12-30,19:30,Newcastle,Nott'm Forest,Hándicap córners visitante -2.5,0.143,6.99
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 7.5 córners en total,0.83,1.2
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 7.5 córners en total,0.17,5.88
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 8.5 córners en total,0.737,1.36
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 8.5 córners en total,0.263,3.8
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 9.5 córners en total,0.629,1.59
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 9.5 córners en total,0.371,2.7
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 10.5 córners en total,0.515,1.94
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 10.5 córners en total,0.485,2.06
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 11.5 córners en total,0.403,2.48
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 11.5 córners en total,0.597,1.68
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Más de 12.5 córners en total,0.301,3.32
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Menos de 12.5 córners en total,0.699,1.43
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local más de 3.5 córners,0.768,1.3
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local menos de 3.5 córners,0.232,4.31
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local más de 4.5 córners,0.627,1.59
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local menos de 4.5 córners,0.373,2.68
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local más de 5.5 córners,0.482,2.07
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local menos de 5.5 córners,0.518,1.93
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local más de 6.5 córners,0.347,2.88
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Local menos de 6.5 córners,0.653,1.53
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante más de 2.5 córners,0.844,1.18
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante menos de 2.5 córners,0.156,6.41
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante más de 3.5 córners,0.709,1.41
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante menos de 3.5 córners,0.291,3.44
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante más de 4.5 córners,0.556,1.8
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante menos de 4.5 córners,0.444,2.25
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante más de 5.5 córners,0.406,2.46
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Visitante menos de 5.5 córners,0.594,1.68
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local -2.5,0.318,3.14
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante +2.5,0.682,1.47
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local -1.5,0.406,2.46
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante +1.5,0.594,1.68
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local -0.5,0.5,2.0
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante +0.5,0.5,2.0
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local +0.5,0.593,1.69
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante -0.5,0.407,2.46
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local +1.5,0.682,1.47
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante -1.5,0.318,3.14
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners local +2.5,0.763,1.31
+SC0,2026-12-30,19:45,Aberdeen,Motherwell,Hándicap córners visitante -2.5,0.237,4.22
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 7.5 córners en total,0.879,1.14
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 7.5 córners en total,0.121,8.26
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 8.5 córners en total,0.804,1.24
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 8.5 córners en total,0.196,5.1
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 9.5 córners en total,0.71,1.41
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 9.5 córners en total,0.29,3.45
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 10.5 córners en total,0.604,1.66
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 10.5 córners en total,0.396,2.53
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 11.5 córners en total,0.494,2.02
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 11.5 córners en total,0.506,1.98
+SC0,2026-12-30,19:45,Dundee United,Celtic,Más de 12.5 córners en total,0.387,2.58
+SC0,2026-12-30,19:45,Dundee United,Celtic,Menos de 12.5 córners en total,0.613,1.63
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local más de 3.5 córners,0.591,1.69
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local menos de 3.5 córners,0.409,2.44
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local más de 4.5 córners,0.426,2.35
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local menos de 4.5 córners,0.574,1.74
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local más de 5.5 córners,0.284,3.52
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local menos de 5.5 córners,0.716,1.4
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local más de 6.5 córners,0.174,5.75
+SC0,2026-12-30,19:45,Dundee United,Celtic,Local menos de 6.5 córners,0.826,1.21
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante más de 2.5 córners,0.957,1.04
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante menos de 2.5 córners,0.043,23.26
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante más de 3.5 córners,0.898,1.11
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante menos de 3.5 córners,0.102,9.8
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante más de 4.5 córners,0.807,1.24
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante menos de 4.5 córners,0.193,5.18
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante más de 5.5 córners,0.692,1.45
+SC0,2026-12-30,19:45,Dundee United,Celtic,Visitante menos de 5.5 córners,0.308,3.25
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local -2.5,0.096,10.42
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante +2.5,0.904,1.11
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local -1.5,0.146,6.85
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante +1.5,0.854,1.17
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local -0.5,0.209,4.78
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante +0.5,0.791,1.26
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local +0.5,0.284,3.52
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante -0.5,0.716,1.4
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local +1.5,0.369,2.71
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante -1.5,0.631,1.58
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners local +2.5,0.458,2.18
+SC0,2026-12-30,19:45,Dundee United,Celtic,Hándicap córners visitante -2.5,0.542,1.85
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 7.5 córners en total,0.796,1.26
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 7.5 córners en total,0.204,4.9
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 8.5 córners en total,0.694,1.44
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 8.5 córners en total,0.306,3.27
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 9.5 córners en total,0.58,1.72
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 9.5 córners en total,0.42,2.38
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 10.5 córners en total,0.463,2.16
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 10.5 córners en total,0.537,1.86
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 11.5 córners en total,0.353,2.83
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 11.5 córners en total,0.647,1.55
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Más de 12.5 córners en total,0.257,3.89
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Menos de 12.5 córners en total,0.743,1.35
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local más de 3.5 córners,0.82,1.22
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local menos de 3.5 córners,0.18,5.56
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local más de 4.5 córners,0.695,1.44
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local menos de 4.5 córners,0.305,3.28
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local más de 5.5 córners,0.557,1.8
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local menos de 5.5 córners,0.443,2.26
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local más de 6.5 córners,0.421,2.38
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Local menos de 6.5 córners,0.579,1.73
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante más de 2.5 córners,0.737,1.36
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante menos de 2.5 córners,0.263,3.8
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante más de 3.5 córners,0.566,1.77
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante menos de 3.5 córners,0.434,2.3
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante más de 4.5 córners,0.4,2.5
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante menos de 4.5 córners,0.6,1.67
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante más de 5.5 córners,0.26,3.85
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Visitante menos de 5.5 córners,0.74,1.35
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local -2.5,0.453,2.21
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante +2.5,0.547,1.83
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local -1.5,0.549,1.82
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante +1.5,0.451,2.22
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local -0.5,0.643,1.56
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante +0.5,0.357,2.8
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local +0.5,0.731,1.37
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante -0.5,0.269,3.72
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local +1.5,0.808,1.24
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante -1.5,0.192,5.21
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners local +2.5,0.871,1.15
+SC0,2026-12-30,19:45,Hibernian,St Mirren,Hándicap córners visitante -2.5,0.129,7.75
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 7.5 córners en total,0.821,1.22
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 7.5 córners en total,0.179,5.59
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 8.5 córners en total,0.726,1.38
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 8.5 córners en total,0.274,3.65
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 9.5 córners en total,0.616,1.62
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 9.5 córners en total,0.384,2.6
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 10.5 córners en total,0.501,2.0
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 10.5 córners en total,0.499,2.0
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 11.5 córners en total,0.39,2.56
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 11.5 córners en total,0.61,1.64
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Más de 12.5 córners en total,0.289,3.46
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Menos de 12.5 córners en total,0.711,1.41
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local más de 3.5 córners,0.792,1.26
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local menos de 3.5 córners,0.208,4.81
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local más de 4.5 córners,0.658,1.52
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local menos de 4.5 córners,0.342,2.92
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local más de 5.5 córners,0.515,1.94
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local menos de 5.5 córners,0.485,2.06
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local más de 6.5 córners,0.379,2.64
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Local menos de 6.5 córners,0.621,1.61
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante más de 2.5 córners,0.811,1.23
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante menos de 2.5 córners,0.189,5.29
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante más de 3.5 córners,0.662,1.51
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante menos de 3.5 córners,0.338,2.96
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante más de 4.5 córners,0.502,1.99
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante menos de 4.5 córners,0.498,2.01
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante más de 5.5 córners,0.353,2.83
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Visitante menos de 5.5 córners,0.647,1.55
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local -2.5,0.368,2.72
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante +2.5,0.632,1.58
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local -1.5,0.46,2.17
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante +1.5,0.54,1.85
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local -0.5,0.555,1.8
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante +0.5,0.445,2.25
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local +0.5,0.647,1.55
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante -0.5,0.353,2.83
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local +1.5,0.732,1.37
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante -1.5,0.268,3.73
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners local +2.5,0.807,1.24
+SC0,2026-12-30,19:45,Kilmarnock,Falkirk,Hándicap córners visitante -2.5,0.193,5.18
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 7.5 córners en total,0.843,1.19
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 7.5 córners en total,0.157,6.37
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 8.5 córners en total,0.754,1.33
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 8.5 córners en total,0.246,4.07
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 9.5 córners en total,0.649,1.54
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 9.5 córners en total,0.351,2.85
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 10.5 córners en total,0.537,1.86
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 10.5 córners en total,0.463,2.16
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 11.5 córners en total,0.425,2.35
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 11.5 córners en total,0.575,1.74
+SC0,2026-12-30,19:45,Rangers,Dundee,Más de 12.5 córners en total,0.321,3.12
+SC0,2026-12-30,19:45,Rangers,Dundee,Menos de 12.5 córners en total,0.679,1.47
+SC0,2026-12-30,19:45,Rangers,Dundee,Local más de 3.5 córners,0.937,1.07
+SC0,2026-12-30,19:45,Rangers,Dundee,Local menos de 3.5 córners,0.063,15.87
+SC0,2026-12-30,19:45,Rangers,Dundee,Local más de 4.5 córners,0.872,1.15
+SC0,2026-12-30,19:45,Rangers,Dundee,Local menos de 4.5 córners,0.128,7.81
+SC0,2026-12-30,19:45,Rangers,Dundee,Local más de 5.5 córners,0.779,1.28
+SC0,2026-12-30,19:45,Rangers,Dundee,Local menos de 5.5 córners,0.221,4.52
+SC0,2026-12-30,19:45,Rangers,Dundee,Local más de 6.5 córners,0.668,1.5
+SC0,2026-12-30,19:45,Rangers,Dundee,Local menos de 6.5 córners,0.332,3.01
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante más de 2.5 córners,0.508,1.97
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante menos de 2.5 córners,0.492,2.03
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante más de 3.5 córners,0.318,3.14
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante menos de 3.5 córners,0.682,1.47
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante más de 4.5 córners,0.177,5.65
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante menos de 4.5 córners,0.823,1.22
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante más de 5.5 córners,0.088,11.36
+SC0,2026-12-30,19:45,Rangers,Dundee,Visitante menos de 5.5 córners,0.912,1.1
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local -2.5,0.753,1.33
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante +2.5,0.247,4.05
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local -1.5,0.827,1.21
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante +1.5,0.173,5.78
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local -0.5,0.887,1.13
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante +0.5,0.113,8.85
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local +0.5,0.931,1.07
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante -0.5,0.069,14.49
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local +1.5,0.961,1.04
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante -1.5,0.039,25.64
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners local +2.5,0.98,1.02
+SC0,2026-12-30,19:45,Rangers,Dundee,Hándicap córners visitante -2.5,0.02,50.0
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 7.5 córners en total,0.806,1.24
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 7.5 córners en total,0.194,5.15
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 8.5 córners en total,0.707,1.41
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 8.5 córners en total,0.293,3.41
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 9.5 córners en total,0.595,1.68
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 9.5 córners en total,0.405,2.47
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 10.5 córners en total,0.479,2.09
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 10.5 córners en total,0.521,1.92
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 11.5 córners en total,0.368,2.72
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 11.5 córners en total,0.632,1.58
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Más de 12.5 córners en total,0.27,3.7
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Menos de 12.5 córners en total,0.73,1.37
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local más de 3.5 córners,0.541,1.85
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local menos de 3.5 córners,0.459,2.18
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local más de 4.5 córners,0.376,2.66
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local menos de 4.5 córners,0.624,1.6
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local más de 5.5 córners,0.239,4.18
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local menos de 5.5 córners,0.761,1.31
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local más de 6.5 córners,0.139,7.19
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Local menos de 6.5 córners,0.861,1.16
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante más de 2.5 córners,0.929,1.08
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante menos de 2.5 córners,0.071,14.08
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante más de 3.5 córners,0.844,1.18
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante menos de 3.5 córners,0.156,6.41
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante más de 4.5 córners,0.728,1.37
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante menos de 4.5 córners,0.272,3.68
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante más de 5.5 córners,0.594,1.68
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Visitante menos de 5.5 córners,0.406,2.46
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local -2.5,0.107,9.35
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante +2.5,0.893,1.12
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local -1.5,0.164,6.1
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante +1.5,0.836,1.2
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local -0.5,0.235,4.26
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante +0.5,0.765,1.31
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local +0.5,0.318,3.14
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante -0.5,0.682,1.47
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local +1.5,0.41,2.44
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante -1.5,0.59,1.69
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners local +2.5,0.505,1.98
+SC0,2026-12-30,19:45,St Johnstone,Hearts,Hándicap córners visitante -2.5,0.495,2.02
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 7.5 córners en total,0.806,1.24
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 7.5 córners en total,0.194,5.15
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 8.5 córners en total,0.707,1.41
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 8.5 córners en total,0.293,3.41
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 9.5 córners en total,0.595,1.68
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 9.5 córners en total,0.405,2.47
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 10.5 córners en total,0.478,2.09
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 10.5 córners en total,0.522,1.92
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 11.5 córners en total,0.368,2.72
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 11.5 córners en total,0.632,1.58
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Más de 12.5 córners en total,0.269,3.72
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Menos de 12.5 córners en total,0.731,1.37
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local más de 3.5 córners,0.723,1.38
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local menos de 3.5 córners,0.277,3.61
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local más de 4.5 córners,0.572,1.75
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local menos de 4.5 córners,0.428,2.34
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local más de 5.5 córners,0.424,2.36
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local menos de 5.5 córners,0.576,1.74
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local más de 6.5 córners,0.294,3.4
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Local menos de 6.5 córners,0.706,1.42
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante más de 2.5 córners,0.851,1.18
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante menos de 2.5 córners,0.149,6.71
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante más de 3.5 córners,0.719,1.39
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante menos de 3.5 córners,0.281,3.56
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante más de 4.5 córners,0.567,1.76
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante menos de 4.5 córners,0.433,2.31
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante más de 5.5 córners,0.418,2.39
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Visitante menos de 5.5 córners,0.582,1.72
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local -2.5,0.275,3.64
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante +2.5,0.725,1.38
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local -1.5,0.362,2.76
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante +1.5,0.638,1.57
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local -0.5,0.455,2.2
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante +0.5,0.545,1.83
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local +0.5,0.55,1.82
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante -0.5,0.45,2.22
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local +1.5,0.643,1.56
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante -1.5,0.357,2.8
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners local +2.5,0.729,1.37
+E0,2026-12-30,20:15,Aston Villa,Liverpool,Hándicap córners visitante -2.5,0.271,3.69
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 7.5 córners en total,0.747,1.34
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 7.5 córners en total,0.253,3.95
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 8.5 córners en total,0.634,1.58
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 8.5 córners en total,0.366,2.73
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 9.5 córners en total,0.514,1.95
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 9.5 córners en total,0.486,2.06
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 10.5 córners en total,0.396,2.53
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 10.5 córners en total,0.604,1.66
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 11.5 córners en total,0.291,3.44
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 11.5 córners en total,0.709,1.41
+E0,2026-12-30,20:15,Ipswich,Chelsea,Más de 12.5 córners en total,0.203,4.93
+E0,2026-12-30,20:15,Ipswich,Chelsea,Menos de 12.5 córners en total,0.797,1.25
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local más de 3.5 córners,0.515,1.94
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local menos de 3.5 córners,0.485,2.06
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local más de 4.5 córners,0.35,2.86
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local menos de 4.5 córners,0.65,1.54
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local más de 5.5 córners,0.218,4.59
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local menos de 5.5 córners,0.782,1.28
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local más de 6.5 córners,0.123,8.13
+E0,2026-12-30,20:15,Ipswich,Chelsea,Local menos de 6.5 córners,0.877,1.14
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante más de 2.5 córners,0.901,1.11
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante menos de 2.5 córners,0.099,10.1
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante más de 3.5 córners,0.796,1.26
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante menos de 3.5 córners,0.204,4.9
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante más de 4.5 córners,0.663,1.51
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante menos de 4.5 córners,0.337,2.97
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante más de 5.5 córners,0.52,1.92
+E0,2026-12-30,20:15,Ipswich,Chelsea,Visitante menos de 5.5 córners,0.48,2.08
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local -2.5,0.119,8.4
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante +2.5,0.881,1.14
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local -1.5,0.181,5.52
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante +1.5,0.819,1.22
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local -0.5,0.259,3.86
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante +0.5,0.741,1.35
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local +0.5,0.348,2.87
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante -0.5,0.652,1.53
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local +1.5,0.445,2.25
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante -1.5,0.555,1.8
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners local +2.5,0.544,1.84
+E0,2026-12-30,20:15,Ipswich,Chelsea,Hándicap córners visitante -2.5,0.456,2.19
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 7.5 córners en total,0.76,1.32
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 7.5 córners en total,0.24,4.17
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 8.5 córners en total,0.65,1.54
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 8.5 córners en total,0.35,2.86
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 9.5 córners en total,0.532,1.88
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 9.5 córners en total,0.468,2.14
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 10.5 córners en total,0.414,2.42
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 10.5 córners en total,0.586,1.71
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 11.5 córners en total,0.307,3.26
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 11.5 córners en total,0.693,1.44
+P1,2026-12-30,20:15,Estoril,Alverca,Más de 12.5 córners en total,0.217,4.61
+P1,2026-12-30,20:15,Estoril,Alverca,Menos de 12.5 córners en total,0.783,1.28
+P1,2026-12-30,20:15,Estoril,Alverca,Local más de 3.5 córners,0.709,1.41
+P1,2026-12-30,20:15,Estoril,Alverca,Local menos de 3.5 córners,0.291,3.44
+P1,2026-12-30,20:15,Estoril,Alverca,Local más de 4.5 córners,0.556,1.8
+P1,2026-12-30,20:15,Estoril,Alverca,Local menos de 4.5 córners,0.444,2.25
+P1,2026-12-30,20:15,Estoril,Alverca,Local más de 5.5 córners,0.408,2.45
+P1,2026-12-30,20:15,Estoril,Alverca,Local menos de 5.5 córners,0.592,1.69
+P1,2026-12-30,20:15,Estoril,Alverca,Local más de 6.5 córners,0.279,3.58
+P1,2026-12-30,20:15,Estoril,Alverca,Local menos de 6.5 córners,0.721,1.39
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante más de 2.5 córners,0.811,1.23
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante menos de 2.5 córners,0.189,5.29
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante más de 3.5 córners,0.662,1.51
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante menos de 3.5 córners,0.338,2.96
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante más de 4.5 córners,0.502,1.99
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante menos de 4.5 córners,0.498,2.01
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante más de 5.5 córners,0.353,2.83
+P1,2026-12-30,20:15,Estoril,Alverca,Visitante menos de 5.5 córners,0.647,1.55
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local -2.5,0.297,3.37
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante +2.5,0.703,1.42
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local -1.5,0.388,2.58
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante +1.5,0.612,1.63
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local -0.5,0.485,2.06
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante +0.5,0.515,1.94
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local +0.5,0.583,1.72
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante -0.5,0.417,2.4
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local +1.5,0.676,1.48
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante -1.5,0.324,3.09
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners local +2.5,0.761,1.31
+P1,2026-12-30,20:15,Estoril,Alverca,Hándicap córners visitante -2.5,0.239,4.18

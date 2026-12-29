@@ -1,23 +1,23 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2026-12-28 17:41 UTC_
+_Actualizado: 2026-12-29 16:11 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
-Publicadas: **261** · Calificadas: **72** · Pendientes: **189**
+Publicadas: **390** · Calificadas: **261** · Pendientes: **129**
 
-Probabilidad media que dio el modelo: **80.6 %** · Acierto real: **80.6 %**
+Probabilidad media que dio el modelo: **80.5 %** · Acierto real: **85.4 %**
 
 Si el acierto real queda cerca de la probabilidad media, el modelo está bien calibrado.
 
 | familia | opciones | prob_media | acierto |
 |---|---|---|---|
-| Hándicap local | 14 | 81.8 % | 92.9 % |
-| Hándicap visitante | 3 | 80.4 % | 66.7 % |
-| Local más de | 11 | 80.2 % | 90.9 % |
-| Local menos de | 6 | 80.5 % | 83.3 % |
-| Total más de | 9 | 79.3 % | 100.0 % |
-| Total menos de | 14 | 80.6 % | 64.3 % |
-| Visitante más de | 11 | 80.5 % | 63.6 % |
-| Visitante menos de | 4 | 81.5 % | 75.0 % |
+| Hándicap local | 51 | 81.4 % | 90.2 % |
+| Hándicap visitante | 20 | 80.4 % | 80.0 % |
+| Local más de | 30 | 80.0 % | 93.3 % |
+| Local menos de | 26 | 80.8 % | 84.6 % |
+| Total más de | 38 | 79.5 % | 89.5 % |
+| Total menos de | 42 | 80.2 % | 76.2 % |
+| Visitante más de | 40 | 80.8 % | 82.5 % |
+| Visitante menos de | 14 | 80.8 % | 85.7 % |
 
 ## 2. Backtest (temporadas pasadas, sin mirar el futuro)
 Temporadas evaluadas: 2425, 2526, 2627 · Partidos: 14352
