@@ -79,7 +79,7 @@ def ejecutar_diario() -> None:
         fut = fut[(inicio > ahora_utc + pd.Timedelta(minutes=15)) | (inicio.isna() & (fut["fecha"] > hoy))].reset_index(drop=True)
         df, fut = rasgos.construir(hist, cfg, fut)
         m = modelo.Modelo(minimos).entrenar(df)
-        fut_ok = fut[(fut["l_n"] >= minimos) & (fut["v_n"] >= minimos)].reset_index(drop=True)
+        fut_ok = pd.DataFrame() if fut is None else fut[(fut["l_n"] >= minimos) & (fut["v_n"] >= minimos)].reset_index(drop=True) 
     if len(fut_ok):
         esp = m.predecir(fut_ok)
         fut_ok["esp_l"], fut_ok["esp_v"] = esp["esp_l"].to_numpy(), esp["esp_v"].to_numpy()
