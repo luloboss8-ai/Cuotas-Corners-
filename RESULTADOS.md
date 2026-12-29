@@ -1,6 +1,6 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2026-12-29 16:11 UTC_
+_Actualizado: 2026-12-29 16:14 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
 Publicadas: **390** · Calificadas: **261** · Pendientes: **129**
 
