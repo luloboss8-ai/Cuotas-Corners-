@@ -1,6 +1,6 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2027-01-01 10:45 UTC_
+_Actualizado: 2027-01-01 17:32 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
 Publicadas: **669** · Calificadas: **390** · Pendientes: **279**
 
