@@ -1,8 +1,8 @@
 # Resultados del modelo de córners
 
-_Actualizado: 2026-12-31 17:41 UTC_
+_Actualizado: 2027-01-01 10:45 UTC_
 ## 1. Opciones publicadas antes de cada partido (en vivo)
-Publicadas: **390** · Calificadas: **390** · Pendientes: **0**
+Publicadas: **669** · Calificadas: **390** · Pendientes: **279**
 
 Probabilidad media que dio el modelo: **80.5 %** · Acierto real: **84.1 %**
 
